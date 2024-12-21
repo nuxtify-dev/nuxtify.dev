@@ -22,5 +22,8 @@
     "@mdi/js": "^7.4.47",
     "@nuxtjs/seo": "^2.0.2",
     "vuetify-nuxt-module": "^0.18.3"
+  },
+  "overrides": {
+    "tinyglobby": "https://pkg.pr.new/tinyglobby@d51e2b9"
   }
 }
