@@ -10,8 +10,17 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@nuxtjs/sanity": "^1.13.2",
+    "@sanity/image-url": "^1.1.0",
+    "firebase-functions": "^6.2.0",
+    "h3-compression": "^0.3.2",
     "nuxt": "^3.14.1592",
-    "vue": "latest",
-    "vue-router": "latest"
+    "posthog-js": "^1.203.1",
+    "simple-icons": "^13.21.0"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "@nuxtjs/seo": "^2.0.2",
+    "vuetify-nuxt-module": "^0.18.3"
   }
 }
