@@ -20,8 +20,8 @@ export default defineAppConfig({
     support: "support@nuxtify.dev",
   },
 
-  // Announcement Bar
-  announcementBar: {
+  // Announcement
+  announcement: {
     show: true,
     message: "Launch your marketing site in minutes with Nuxtify!",
     buttonText: "Try For Free",
