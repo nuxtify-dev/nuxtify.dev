@@ -5,8 +5,8 @@ export default defineVuetifyConfiguration({
     themes: {
       light: {
         colors: {
-          primary: "#000000",
-          secondary: "#FF6723",
+          primary: "#020420",
+          secondary: "#00DC82",
         },
       },
     },
