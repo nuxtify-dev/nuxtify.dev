@@ -4,7 +4,7 @@ import type { Link, FooterLinks } from "../../nuxtify-base/types/links";
 // Main
 export const navPrimaryCtaLink: Link = {
   text: "Get Started",
-  to: "/docs/getting-started",
+  to: "/docs",
 };
 
 export const navSecondaryCtaLink: Link = {

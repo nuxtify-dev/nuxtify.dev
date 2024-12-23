@@ -20,6 +20,14 @@ export default defineAppConfig({
     support: "support@nuxtify.dev",
   },
 
+  // Announcement Bar
+  announcementBar: {
+    show: true,
+    message: "Launch your marketing site in minutes with Nuxtify!",
+    buttonText: "Try For Free",
+    buttonUrl: "/docs",
+  },
+
   // Footer
   footer: {
     copyright: "Nuxtify",
@@ -28,8 +36,8 @@ export default defineAppConfig({
         name: "David Stack",
         domain: "davidstack.io",
       },
-      text: "Mindfully crafted with ❤️ by",
-      message: "For developers around the world.",
+      prependText: "Mindfully crafted with ❤️ by",
+      appendText: "For developers around the world.",
     },
   },
 });
