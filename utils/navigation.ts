@@ -3,8 +3,10 @@ import type { Link, FooterLinks } from "../../nuxtify-base/types/links";
 
 // Main
 export const navPrimaryCtaLink: Link = {
-  text: "Get Started",
-  to: "/docs",
+  text: "Star on GitHub",
+  href: "https://github.com/nuxtify-dev/nuxtify-base",
+  icon: mdiGithub,
+  openNew: true,
 };
 
 export const navSecondaryCtaLink: Link = {
@@ -17,9 +19,17 @@ export const navLinks: Link[] = [
     text: "About",
     to: "/about",
   },
+  // {
+  //   text: "Showcase",
+  //   to: "/showcase",
+  // },
   {
     text: "Docs",
     to: "/docs",
+  },
+  {
+    text: "Premium",
+    to: "/cms",
   },
   // {
   //   text: "Wall of Love",
@@ -49,8 +59,21 @@ export const footerPrimaryLinks: FooterLinks[] = [
         to: "/docs",
       },
       {
-        text: "Changelog",
-        to: "/changelog",
+        text: "Premium",
+        to: "/cms",
+      },
+      // {
+      //   text: "Showcase",
+      //   to: "/showcase",
+      // },
+      // {
+      //   text: "Changelog",
+      //   to: "/changelog",
+      // },
+      {
+        text: "Star on GitHub",
+        href: "https://github.com/nuxtify-dev/nuxtify-base",
+        openNew: true,
       },
     ],
   },
@@ -74,25 +97,25 @@ export const footerPrimaryLinks: FooterLinks[] = [
         text: "Marketing for Devs",
         href: "https://quietstartup.com",
       },
-      {
-        text: "Articles",
-        to: "/articles",
-      },
+      // {
+      //   text: "Articles",
+      //   to: "/articles",
+      // },
     ],
   },
 ];
 
 export const footerSecondaryLinks: Link[] = [
-  {
-    text: "Privacy",
-    to: "/privacy",
-  },
-  {
-    text: "Terms",
-    to: "/terms",
-  },
-  {
-    text: "Accessibility",
-    to: "/accessibility",
-  },
+  // {
+  //   text: "Privacy",
+  //   to: "/privacy",
+  // },
+  // {
+  //   text: "Terms",
+  //   to: "/terms",
+  // },
+  // {
+  //   text: "Accessibility",
+  //   to: "/accessibility",
+  // },
 ];
