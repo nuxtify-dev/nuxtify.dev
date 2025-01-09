@@ -6,7 +6,7 @@ export const navPrimaryCtaLink: Link = {
   text: "Star on GitHub",
   href: "https://github.com/nuxtify-dev/nuxtify-base",
   icon: mdiGithub,
-  openNew: true,
+  openInNew: true,
 };
 
 export const navSecondaryCtaLink: Link = {
@@ -73,7 +73,7 @@ export const footerPrimaryLinks: FooterLinks[] = [
       {
         text: "Star on GitHub",
         href: "https://github.com/nuxtify-dev/nuxtify-base",
-        openNew: true,
+        openInNew: true,
       },
     ],
   },
@@ -96,6 +96,7 @@ export const footerPrimaryLinks: FooterLinks[] = [
       {
         text: "Marketing for Devs",
         href: "https://quietstartup.com",
+        openInNew: true,
       },
       // {
       //   text: "Articles",
