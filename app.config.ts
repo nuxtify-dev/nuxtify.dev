@@ -22,7 +22,7 @@ export default defineAppConfig({
 
   // Announcement
   announcement: {
-    show: true,
+    show: false,
     message: "Launch your marketing site in minutes with Nuxtify!",
     buttonText: "Try For Free",
     buttonUrl: "/docs",

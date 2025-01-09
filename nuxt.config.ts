@@ -13,7 +13,7 @@ export default defineNuxtConfig({
     url: "https://nuxtify.dev",
     name: "Nuxtify",
     description:
-      "Launch your marketing website in minutes with a fully-customizable, deploy anywhere Nuxt boilerplate.",
+      "Launch your marketing website in minutes with a fully-customizable, deploy anywhere Nuxt boilerplate. Powered by an open source core.",
   },
 
   // Runtime config
