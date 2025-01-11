@@ -28,7 +28,7 @@ export const navLinks: Link[] = [
     to: "/docs",
   },
   {
-    text: "Premium",
+    text: "CMS Pro",
     to: "/cms",
   },
   // {
@@ -59,7 +59,7 @@ export const footerPrimaryLinks: FooterLinks[] = [
         to: "/docs",
       },
       {
-        text: "Premium",
+        text: "CMS Pro",
         to: "/cms",
       },
       // {
