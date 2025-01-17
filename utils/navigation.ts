@@ -28,8 +28,8 @@ export const navLinks: Link[] = [
     to: "/docs",
   },
   {
-    text: "CMS Pro",
-    to: "/cms",
+    text: "Pro",
+    to: "/pro",
   },
   // {
   //   text: "Wall of Love",
@@ -59,8 +59,8 @@ export const footerPrimaryLinks: FooterLinks[] = [
         to: "/docs",
       },
       {
-        text: "CMS Pro",
-        to: "/cms",
+        text: "Pro",
+        to: "/pro",
       },
       // {
       //   text: "Showcase",
