@@ -3,10 +3,10 @@ import type { Link, FooterLinks } from "../../nuxtify-base/types/links";
 
 // Main
 export const navPrimaryCtaLink: Link = {
-  text: "Star on GitHub",
-  href: "https://github.com/nuxtify-dev/nuxtify-base",
-  icon: mdiGithub,
-  openInNew: true,
+  text: "", // text: "Star on GitHub",
+  // href: "https://github.com/nuxtify-dev/nuxtify-base",
+  // icon: mdiGithub,
+  // openInNew: true,
 };
 
 export const navSecondaryCtaLink: Link = {
@@ -70,11 +70,11 @@ export const footerPrimaryLinks: FooterLinks[] = [
       //   text: "Changelog",
       //   to: "/changelog",
       // },
-      {
-        text: "Star on GitHub",
-        href: "https://github.com/nuxtify-dev/nuxtify-base",
-        openInNew: true,
-      },
+      // {
+      //   text: "Star on GitHub",
+      //   href: "https://github.com/nuxtify-dev/nuxtify-base",
+      //   openInNew: true,
+      // },
     ],
   },
   {

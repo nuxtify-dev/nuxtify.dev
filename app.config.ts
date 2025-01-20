@@ -4,7 +4,7 @@ export default defineAppConfig({
     name: "Nuxtify",
     domain: "nuxtify.dev",
     tagline:
-      "Launch your marketing website in minutes with a fully-customizable, deploy anywhere Nuxt boilerplate.",
+      "Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt boilerplate.",
     logo: {
       prefix: "♾️",
       image: {
