@@ -2,6 +2,11 @@
 export default defineNuxtConfig({
   extends: ["../nuxtify-cms", "../nuxtify-shared"],
 
+  // Nitro
+  nitro: {
+    preset: "cloudflare_pages",
+  },
+
   // Module config
   sanity: {
     projectId: "eiwuswev",
