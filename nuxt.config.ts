@@ -26,7 +26,7 @@ export default defineNuxtConfig({
     // Config within public will be also exposed to the client
     public: {
       posthog: {
-        publicKey: "",
+        publicKey: "phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I",
       },
     },
   },
