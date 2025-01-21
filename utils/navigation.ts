@@ -52,20 +52,20 @@ export const footerPrimaryLinks: FooterLinks[] = [
     title: "Nuxtify",
     links: [
       // {
-      //   text: "Pricing",
-      //   to: "/pricing",
-      // },
-      // {
       //   text: "Wall of Love",
       //   to: "/testimonials",
       // },
       {
-        text: "Docs",
-        to: "/docs",
+        text: "About",
+        to: "/about",
       },
       {
         text: "Pro",
         to: "/pro",
+      },
+      {
+        text: "Contact",
+        to: "/contact",
       },
       // {
       //   text: "Showcase",
@@ -83,30 +83,21 @@ export const footerPrimaryLinks: FooterLinks[] = [
     ],
   },
   {
-    title: "Me",
-    links: [
-      {
-        text: "About",
-        to: "/about",
-      },
-      {
-        text: "Contact",
-        to: "/contact",
-      },
-    ],
-  },
-  {
     title: "Learn",
     links: [
       {
-        text: "Marketing for Devs",
-        href: "https://quietstartup.com",
-        openInNew: true,
+        text: "Docs",
+        to: "/docs",
       },
       // {
       //   text: "Articles",
       //   to: "/articles",
       // },
+      {
+        text: "Marketing for Devs",
+        href: "https://quietstartup.com",
+        openInNew: true,
+      },
     ],
   },
 ];
