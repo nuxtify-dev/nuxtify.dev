@@ -3,11 +3,16 @@ import type { Link, FooterLinks } from "../../nuxtify-base/types/links";
 
 // Main
 export const navPrimaryCtaLink: Link = {
-  text: "", // text: "Star on GitHub",
-  // href: "https://github.com/nuxtify-dev/nuxtify-base",
-  // icon: mdiGithub,
-  // openInNew: true,
+  text: "Unlock Early Access",
+  to: "/early-access",
+  icon: mdiLockOpenVariant,
 };
+// export const navPrimaryCtaLink: Link = {
+//   text: "Star on GitHub",
+//   href: "https://github.com/nuxtify-dev/nuxtify-base",
+//   icon: mdiGithub,
+//   openInNew: true,
+// };
 
 export const navSecondaryCtaLink: Link = {
   text: "",
