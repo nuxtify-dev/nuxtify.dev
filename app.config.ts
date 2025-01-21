@@ -41,4 +41,9 @@ export default defineAppConfig({
       showPoweredBy: false,
     },
   },
+
+  // Custom Plugins
+  compression: {
+    enabled: false,
+  },
 });
