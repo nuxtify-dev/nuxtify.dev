@@ -16,7 +16,7 @@
     "firebase-functions": "^6.2.0",
     "h3-compression": "^0.3.2",
     "nuxt": "^3.14.1592",
-    "posthog-js": "^1.205.0",
+    "posthog-js": "^1.207.2",
     "simple-icons": "^13.21.0"
   },
   "devDependencies": {
