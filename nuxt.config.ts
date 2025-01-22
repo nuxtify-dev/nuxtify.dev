@@ -2,7 +2,7 @@
 export default defineNuxtConfig({
   extends: ["../nuxtify-cms", "../nuxtify-shared"],
 
-  // Nitro
+  // Hosting
   nitro: {
     preset: "cloudflare_pages",
   },
@@ -19,6 +19,9 @@ export default defineNuxtConfig({
     name: "Nuxtify",
     description:
       "Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter. Powered by an open source core.",
+  },
+  robots: {
+    disallow: ["/ingest"],
   },
 
   // Runtime config
