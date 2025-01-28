@@ -33,4 +33,12 @@ export default defineNuxtConfig({
       },
     },
   },
+
+  // Route rules
+  routeRules: {
+    // Redirects
+    "/cms": {
+      redirect: { to: "/pro", statusCode: 301 },
+    },
+  },
 });
