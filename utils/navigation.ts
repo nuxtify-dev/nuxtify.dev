@@ -24,10 +24,10 @@ export const navLinks: Link[] = [
     text: "About",
     to: "/about",
   },
-  // {
-  //   text: "Showcase",
-  //   to: "/showcase",
-  // },
+  {
+    text: "Showcase",
+    to: "/showcase",
+  },
   {
     text: "Docs",
     to: "/docs",
@@ -93,11 +93,11 @@ export const footerPrimaryLinks: FooterLinks[] = [
       //   text: "Articles",
       //   to: "/articles",
       // },
-      {
-        text: "Marketing for Devs",
-        href: "https://quietstartup.com",
-        openInNew: true,
-      },
+      // {
+      //   text: "Marketing for Devs",
+      //   href: "https://quietstartup.com",
+      //   openInNew: true,
+      // },
     ],
   },
 ];
