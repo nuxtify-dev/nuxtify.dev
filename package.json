@@ -15,12 +15,12 @@
     "@nuxtjs/sanity": "^1.13.3",
     "@sanity/image-url": "^1.1.0",
     "nuxt": "^3.14.1592",
-    "posthog-js": "^1.211.2",
+    "posthog-js": "^1.227.0",
     "simple-icons": "^13.21.0"
   },
   "devDependencies": {
     "@mdi/js": "^7.4.47",
-    "@nuxtjs/seo": "^2.1.0",
+    "@nuxtjs/seo": "^2.2.0",
     "vuetify-nuxt-module": "^0.18.3"
   },
   "overrides": {
