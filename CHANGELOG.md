@@ -31,6 +31,11 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.1.2] - 2025-03-05
+
+- ui: update navigation
+- chore(deps): update nuxt seo and posthog
+
 ## [0.1.1] - 2025-01-28
 
 - seo: block robots from /ingest
