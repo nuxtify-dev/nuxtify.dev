@@ -15,7 +15,7 @@
     "@nuxtjs/sanity": "^1.13.3",
     "@sanity/image-url": "^1.1.0",
     "nuxt": "^3.16.2",
-    "posthog-js": "^1.227.0",
+    "posthog-js": "^1.234.7",
     "simple-icons": "^13.21.0"
   },
   "devDependencies": {
