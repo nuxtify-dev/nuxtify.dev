@@ -14,7 +14,7 @@
   "dependencies": {
     "@nuxtjs/sanity": "^1.13.3",
     "@sanity/image-url": "^1.1.0",
-    "nuxt": "^3.14.1592",
+    "nuxt": "^3.16.2",
     "posthog-js": "^1.227.0",
     "simple-icons": "^13.21.0"
   },
@@ -23,8 +23,5 @@
     "@nuxtify/pages": "file:../nuxtify-pages/nuxtify-pages-0.1.0.tgz",
     "@nuxtjs/seo": "^2.2.0",
     "vuetify-nuxt-module": "^0.18.3"
-  },
-  "overrides": {
-    "tinyglobby": "https://pkg.pr.new/tinyglobby@d51e2b9"
   }
 }
