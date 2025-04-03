@@ -31,10 +31,16 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.0] - 2025-04-03
+
+- refactor!: use @nuxtify/pages module
+- dx: add .wrangler to gitignore
+- chore(deps): update nuxt, nuxt-seo, and posthog
+
 ## [0.1.2] - 2025-03-05
 
 - ui: update navigation
-- chore(deps): update nuxt seo and posthog
+- chore(deps): update nuxt-seo and posthog
 
 ## [0.1.1] - 2025-01-28
 
