@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@mdi/js": "^7.4.47",
+    "@nuxtify/pages": "file:../nuxtify-pages/nuxtify-pages-0.1.0.tgz",
     "@nuxtjs/seo": "^2.2.0",
     "vuetify-nuxt-module": "^0.18.3"
   },
