@@ -16,12 +16,15 @@
     "@sanity/image-url": "^1.1.0",
     "nuxt": "^3.16.2",
     "posthog-js": "^1.234.7",
-    "simple-icons": "^13.21.0"
+    "react": "^19.1.0",
+    "simple-icons": "^13.21.0",
+    "unstorage": "^1.15.0"
   },
   "devDependencies": {
     "@mdi/js": "^7.4.47",
     "@nuxtify/pages": "file:../nuxtify-pages/nuxtify-pages-0.1.0.tgz",
     "@nuxtjs/seo": "^3.0.2",
-    "vuetify-nuxt-module": "^0.18.3"
+    "typescript": "^5.8.2",
+    "vuetify-nuxt-module": "^0.18.5"
   }
 }
