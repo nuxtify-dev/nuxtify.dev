@@ -1,3 +1,5 @@
+import { mdiLockOpenVariant } from "@mdi/js";
+
 export default defineNuxtConfig({
   extends: ["../nuxtify-cms", "../gizio-shared"],
 
@@ -72,7 +74,7 @@ export default defineNuxtConfig({
         {
           text: "Unlock Early Access",
           to: "/early-access",
-          // icon: mdiLockOpenVariant,
+          icon: mdiLockOpenVariant,
         },
       ],
       footerPrimary: [
