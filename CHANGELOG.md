@@ -31,6 +31,11 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.2] - 2025-04-04
+
+- chore(deps): install @nuxtify/pages from npm
+- fix(ui): add icon to main nav button
+
 ## [0.2.1] - 2025-04-03
 
 - chore(deps): explicitly add typescript, react, and unstorage
