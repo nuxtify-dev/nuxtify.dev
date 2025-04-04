@@ -31,6 +31,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.1] - 2025-04-03
+
+- chore(deps): explicitly add typescript, react, and unstorage
+
 ## [0.2.0] - 2025-04-03
 
 - refactor!: use @nuxtify/pages module
