@@ -19,9 +19,7 @@
     "simple-icons": "^13.21.0"
   },
   "devDependencies": {
-    "@mdi/js": "^7.4.47",
     "@nuxtify/pages": "^0.2.0",
-    "@nuxtjs/seo": "^3.0.3",
-    "vuetify-nuxt-module": "^0.18.5"
+    "@nuxtjs/seo": "^3.0.3"
   }
 }
