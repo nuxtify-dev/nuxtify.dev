@@ -156,7 +156,7 @@ export default defineNuxtConfig({
           domain: "davidstack.io",
         },
         prependText: "Mindfully crafted with ❤️ by",
-        appendText: "For developers around the world. Powered by Nuxtify.",
+        appendText: "For web developers around the world. Powered by Nuxtify.",
         showPoweredBy: false,
       },
     },
