@@ -15,7 +15,7 @@ export default defineNuxtConfig({
   },
 
   // Nuxtify
-  nuxtify: {
+  nuxtifyPages: {
     // Brand
     brand: {
       name: "Nuxtify",
