@@ -31,6 +31,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.3] - 2025-05-02
+
+- chore(deps): update nuxtify pages
+- chore(deps): update to nuxt v3.17
+- chore(deps): remove explicit peer packages
+- chore(deps): update minors
+
 ## [0.2.2] - 2025-04-04
 
 - chore(deps): install @nuxtify/pages from npm
