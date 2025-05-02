@@ -31,6 +31,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.5] - 2025-05-02
+
+- fix: disable h3 compression
+
 ## [0.2.4] - 2025-05-02
 
 - fix: correct production deps
