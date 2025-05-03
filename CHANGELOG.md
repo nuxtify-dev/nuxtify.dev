@@ -31,6 +31,11 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.8] - 2025-05-03
+
+- refactor: gizio layer name
+- [nuxtify] refactor: use @portabletext/vue for sanity rich text
+
 ## [0.2.7] - 2025-05-03
 
 - [nuxtify] revert: fix: don't make sanityLink lazy
