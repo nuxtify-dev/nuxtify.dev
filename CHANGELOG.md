@@ -31,6 +31,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.6] - 2025-05-03
+
+- [nuxtify] fix: don't make sanityLink lazy
+
 ## [0.2.5] - 2025-05-02
 
 - fix: disable h3 compression
