@@ -31,6 +31,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.9] - 2025-05-03
+
+- [nuxtify] fix: use <a> instead of <NuxtLink> for Sanity links
+
 ## [0.2.8] - 2025-05-03
 
 - refactor: gizio layer name
