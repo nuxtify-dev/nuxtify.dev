@@ -15,6 +15,7 @@
     "@nuxtify/pages": "^0.2.0",
     "@nuxtjs/sanity": "^1.13.3",
     "@nuxtjs/seo": "^3.0.3",
+    "@portabletext/vue": "^1.0.12",
     "@sanity/image-url": "^1.1.0",
     "nuxt": "^3.17.1",
     "posthog-js": "^1.239.0",
