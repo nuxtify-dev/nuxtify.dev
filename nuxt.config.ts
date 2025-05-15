@@ -1,7 +1,7 @@
 import { mdiLockOpenVariant } from "@mdi/js";
 
 export default defineNuxtConfig({
-  extends: ["../nuxtify-cms", "../gizio-nuxtify"],
+  extends: ["../nuxtify-cms-layer", "../gizio-nuxtify"],
 
   // Hosting
   nitro: {
