@@ -31,6 +31,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.10] - 2025-05-16
+
+- refactor!: update to nuxtify pages v0.3.3
+- fix: nuxtify cms layer name
+- dx: add default vscode formatter
+- chore(deps): update packages
+
 ## [0.2.9] - 2025-05-03
 
 - [nuxtify] fix: use <a> instead of <NuxtLink> for Sanity links
