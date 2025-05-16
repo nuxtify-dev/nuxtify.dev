@@ -3,5 +3,6 @@
     "eiwuswev",
     "nuxtify",
     "portabletext"
-  ]
+  ],
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
 }
