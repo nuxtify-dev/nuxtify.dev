@@ -42,6 +42,17 @@ export default defineNuxtConfig({
       buttonUrl: "/early-access",
     },
 
+    // Credits
+    credits: {
+      creator: {
+        name: "David Stack",
+        domain: "davidstack.io",
+      },
+      prependText: "Mindfully crafted with ❤️ by",
+      appendText: "For web developers around the world. Powered by Nuxtify.",
+      showPoweredBy: false,
+    },
+
     // Navigation
     navigation: {
       primary: [
@@ -150,15 +161,6 @@ export default defineNuxtConfig({
     // Footer
     footer: {
       copyright: "Nuxtify",
-      credits: {
-        creator: {
-          name: "David Stack",
-          domain: "davidstack.io",
-        },
-        prependText: "Mindfully crafted with ❤️ by",
-        appendText: "For web developers around the world. Powered by Nuxtify.",
-        showPoweredBy: false,
-      },
     },
   },
 

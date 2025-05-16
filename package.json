@@ -12,7 +12,7 @@
     "deploy": "npm run build && npx wrangler pages deploy dist/"
   },
   "dependencies": {
-    "@nuxtify/pages": "^0.2.1",
+    "@nuxtify/pages": "^0.3.3",
     "@nuxtjs/sanity": "^1.13.3",
     "@nuxtjs/seo": "^3.0.3",
     "@portabletext/vue": "^1.0.12",
