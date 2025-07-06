@@ -31,6 +31,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.11] - 2025-07-06
+
+- dx: add nuxt eslint
+- refactor: remove gizio layer
+- chore: fix lint errors
+- chore(deps): update minors
+
 ## [0.2.10] - 2025-05-16
 
 - refactor!: update to nuxtify pages v0.3.3
