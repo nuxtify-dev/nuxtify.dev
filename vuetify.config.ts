@@ -1,12 +1,12 @@
-import { defineVuetifyConfiguration } from "vuetify-nuxt-module/custom-configuration";
+import { defineVuetifyConfiguration } from 'vuetify-nuxt-module/custom-configuration'
 
 export default defineVuetifyConfiguration({
   theme: {
     themes: {
       light: {
         colors: {
-          primary: "#020420",
-          secondary: "#00DC82",
+          primary: '#020420',
+          secondary: '#00DC82',
         },
       },
     },
@@ -14,4 +14,4 @@ export default defineVuetifyConfiguration({
   defaults: {
     VBtn: { rounded: 0 },
   },
-});
+})

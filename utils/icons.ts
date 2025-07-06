@@ -1,3 +1,4 @@
 // Brand icons
-import { siGithub } from "simple-icons";
-export const mdiGithub = siGithub.path;
+import { siGithub } from 'simple-icons'
+
+export const mdiGithub = siGithub.path

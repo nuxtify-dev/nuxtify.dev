@@ -1,7 +1,7 @@
-import { mdiLockOpenVariant } from "@mdi/js";
+import { mdiLockOpenVariant } from '@mdi/js'
 
 export default defineNuxtConfig({
-  extends: ["../nuxtify-cms-layer"],
+  extends: ['../nuxtify-cms-layer'],
   eslint: {
     config: {
       stylistic: true,
@@ -9,25 +9,25 @@ export default defineNuxtConfig({
   },
 
   // Hosting
-  compatibilityDate: "2025-07-06",
+  compatibilityDate: '2025-07-06',
   nitro: {
-    preset: "cloudflare_pages",
+    preset: 'cloudflare_pages',
   },
 
   // Modules
-  modules: ["nuxt-posthog", "@nuxt/eslint"],
+  modules: ['nuxt-posthog', '@nuxt/eslint'],
 
   // Module config
   sanity: {
-    projectId: "eiwuswev",
-    apiVersion: "2024-01-08",
+    projectId: 'eiwuswev',
+    apiVersion: '2024-01-08',
   },
   posthog: {
-    publicKey: "phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I",
-    host: "https://us.i.posthog.com",
-    disabled: import.meta.env.NODE_ENV === "development",
+    publicKey: 'phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I',
+    host: 'https://us.i.posthog.com',
+    disabled: import.meta.env.NODE_ENV === 'development',
     clientOptions: {
-      person_profiles: "always",
+      person_profiles: 'always',
       session_recording: {
         maskAllInputs: false,
         maskInputOptions: {
@@ -41,38 +41,38 @@ export default defineNuxtConfig({
   nuxtifyPages: {
     // Brand
     brand: {
-      name: "Nuxtify",
-      domain: "nuxtify.dev",
+      name: 'Nuxtify',
+      domain: 'nuxtify.dev',
       tagline:
-        "Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter.",
+        'Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter.',
       logo: {
-        lightUrl: "/img/nuxtify-logo-light.png", // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
-        darkUrl: "/img/nuxtify-logo-dark.png", // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
+        lightUrl: '/img/nuxtify-logo-light.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
+        darkUrl: '/img/nuxtify-logo-dark.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
       },
     },
 
     // Email
     email: {
-      general: "hello@nuxtify.dev",
-      support: "support@nuxtify.dev",
+      general: 'hello@nuxtify.dev',
+      support: 'support@nuxtify.dev',
     },
 
     // Announcement
     announcement: {
       show: false,
-      message: "Launch your marketing site in minutes with Nuxtify!",
-      buttonText: "Try For Free",
-      buttonUrl: "/early-access",
+      message: 'Launch your marketing site in minutes with Nuxtify!',
+      buttonText: 'Try For Free',
+      buttonUrl: '/early-access',
     },
 
     // Credits
     credits: {
       creator: {
-        name: "David Stack",
-        domain: "davidstack.io",
+        name: 'David Stack',
+        domain: 'davidstack.io',
       },
-      prependText: "© Nuxtify. Mindfully crafted with ❤️ by",
-      appendText: "For web developers around the world. Powered by Nuxtify.",
+      prependText: '© Nuxtify. Mindfully crafted with ❤️ by',
+      appendText: 'For web developers around the world. Powered by Nuxtify.',
       showPoweredBy: false,
     },
 
@@ -80,20 +80,20 @@ export default defineNuxtConfig({
     navigation: {
       primary: [
         {
-          text: "About",
-          to: "/about",
+          text: 'About',
+          to: '/about',
         },
         {
-          text: "Showcase",
-          to: "/showcase",
+          text: 'Showcase',
+          to: '/showcase',
         },
         {
-          text: "Docs",
-          to: "/docs",
+          text: 'Docs',
+          to: '/docs',
         },
         {
-          text: "Pro",
-          to: "/pro",
+          text: 'Pro',
+          to: '/pro',
         },
         // {
         //   text: "Wall of Love",
@@ -106,30 +106,30 @@ export default defineNuxtConfig({
       ],
       secondary: [
         {
-          text: "Unlock Early Access",
-          to: "/early-access",
+          text: 'Unlock Early Access',
+          to: '/early-access',
           icon: mdiLockOpenVariant,
         },
       ],
       altPrimary: [
         {
-          title: "Nuxtify",
+          title: 'Nuxtify',
           links: [
             // {
             //   text: "Wall of Love",
             //   to: "/testimonials",
             // },
             {
-              text: "About",
-              to: "/about",
+              text: 'About',
+              to: '/about',
             },
             {
-              text: "Pro",
-              to: "/pro",
+              text: 'Pro',
+              to: '/pro',
             },
             {
-              text: "Contact",
-              to: "/contact",
+              text: 'Contact',
+              to: '/contact',
             },
             // {
             //   text: "Showcase",
@@ -147,11 +147,11 @@ export default defineNuxtConfig({
           ],
         },
         {
-          title: "Learn",
+          title: 'Learn',
           links: [
             {
-              text: "Docs",
-              to: "/docs",
+              text: 'Docs',
+              to: '/docs',
             },
             // {
             //   text: "Articles",
@@ -184,17 +184,17 @@ export default defineNuxtConfig({
 
   // SEO
   site: {
-    url: "https://nuxtify.dev",
-    name: "Nuxtify",
+    url: 'https://nuxtify.dev',
+    name: 'Nuxtify',
     description:
-      "Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter. Powered by an open source core.",
+      'Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter. Powered by an open source core.',
   },
 
   // Route rules
   routeRules: {
     // Redirects
-    "/cms": {
-      redirect: { to: "/pro", statusCode: 301 },
+    '/cms': {
+      redirect: { to: '/pro', statusCode: 301 },
     },
   },
-});
+})
