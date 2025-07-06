@@ -14,7 +14,7 @@
   "dependencies": {
     "@nuxtify/pages": "^0.4.2",
     "@nuxtjs/sanity": "^1.13.3",
-    "@nuxtjs/seo": "^3.0.3",
+    "@nuxtjs/seo": "^3.1.0",
     "@portabletext/vue": "^1.0.12",
     "@sanity/image-url": "^1.1.0",
     "nuxt": "^3.17.3",
