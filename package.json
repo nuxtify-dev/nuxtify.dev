@@ -24,5 +24,8 @@
     "nuxt": "^3.17.6",
     "nuxt-posthog": "^1.6.3",
     "simple-icons": "^13.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
   }
 }
