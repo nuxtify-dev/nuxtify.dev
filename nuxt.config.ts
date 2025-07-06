@@ -1,17 +1,35 @@
 import { mdiLockOpenVariant } from "@mdi/js";
 
 export default defineNuxtConfig({
-  extends: ["../nuxtify-cms-layer", "../gizio-nuxtify"],
+  extends: ["../nuxtify-cms-layer"],
 
   // Hosting
+  compatibilityDate: "2025-07-06",
   nitro: {
     preset: "cloudflare_pages",
   },
+
+  // Modules
+  modules: ["nuxt-posthog"],
 
   // Module config
   sanity: {
     projectId: "eiwuswev",
     apiVersion: "2024-01-08",
+  },
+  posthog: {
+    publicKey: "phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I",
+    host: "https://us.i.posthog.com",
+    disabled: import.meta.env.NODE_ENV === "development",
+    clientOptions: {
+      person_profiles: "always",
+      session_recording: {
+        maskAllInputs: false,
+        maskInputOptions: {
+          password: true,
+        },
+      },
+    },
   },
 
   // Nuxtify
@@ -165,16 +183,6 @@ export default defineNuxtConfig({
     name: "Nuxtify",
     description:
       "Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter. Powered by an open source core.",
-  },
-
-  // Runtime config
-  runtimeConfig: {
-    // Config within public will be also exposed to the client
-    public: {
-      posthog: {
-        publicKey: "phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I",
-      },
-    },
   },
 
   // Route rules
