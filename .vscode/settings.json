@@ -4,5 +4,10 @@
     "nuxtify",
     "portabletext"
   ],
-  "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "never"
+  },
+  "geminicodeassist.chat.automaticScrolling": false,
+  "geminicodeassist.enableTelemetry": false,
 }

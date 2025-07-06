@@ -2,6 +2,11 @@ import { mdiLockOpenVariant } from "@mdi/js";
 
 export default defineNuxtConfig({
   extends: ["../nuxtify-cms-layer"],
+  eslint: {
+    config: {
+      stylistic: true,
+    },
+  },
 
   // Hosting
   compatibilityDate: "2025-07-06",
@@ -10,7 +15,7 @@ export default defineNuxtConfig({
   },
 
   // Modules
-  modules: ["nuxt-posthog"],
+  modules: ["nuxt-posthog", "@nuxt/eslint"],
 
   // Module config
   sanity: {
