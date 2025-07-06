@@ -48,7 +48,7 @@ export default defineNuxtConfig({
         name: "David Stack",
         domain: "davidstack.io",
       },
-      prependText: "Mindfully crafted with ❤️ by",
+      prependText: "© Nuxtify. Mindfully crafted with ❤️ by",
       appendText: "For web developers around the world. Powered by Nuxtify.",
       showPoweredBy: false,
     },
@@ -88,7 +88,7 @@ export default defineNuxtConfig({
           icon: mdiLockOpenVariant,
         },
       ],
-      footerPrimary: [
+      altPrimary: [
         {
           title: "Nuxtify",
           links: [
@@ -142,7 +142,7 @@ export default defineNuxtConfig({
           ],
         },
       ],
-      footerSecondary: [
+      altSecondary: [
         // {
         //   text: "Privacy",
         //   to: "/privacy",
@@ -156,11 +156,6 @@ export default defineNuxtConfig({
         //   to: "/accessibility",
         // },
       ],
-    },
-
-    // Footer
-    footer: {
-      copyright: "Nuxtify",
     },
   },
 
