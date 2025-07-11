@@ -31,6 +31,12 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 -
 
+## [0.2.12] - 2025-07-11
+
+- ui: remove early access
+- chore: update posthog tracking URL
+- chore(deps): add typescript
+
 ## [0.2.11] - 2025-07-06
 
 - dx: add nuxt eslint
