@@ -1,4 +1,6 @@
-import { mdiLockOpenVariant } from '@mdi/js'
+import { siGithub } from 'simple-icons'
+
+const mdiGithub = siGithub.path
 
 export default defineNuxtConfig({
   extends: ['../nuxtify-cms-layer'],
@@ -84,6 +86,10 @@ export default defineNuxtConfig({
           to: '/about',
         },
         {
+          text: 'Modules',
+          to: '/modules',
+        },
+        {
           text: 'Showcase',
           to: '/showcase',
         },
@@ -106,11 +112,13 @@ export default defineNuxtConfig({
       ],
       secondary: [
         {
-          text: 'Unlock Early Access',
-          to: '/early-access',
-          icon: mdiLockOpenVariant,
+          text: 'View on GitHub',
+          href: 'https://github.com/nuxtify-dev/pages',
+          icon: mdiGithub,
+          openInNew: true,
         },
       ],
+      // Footer
       altPrimary: [
         {
           title: 'Nuxtify',
@@ -120,29 +128,20 @@ export default defineNuxtConfig({
             //   to: "/testimonials",
             // },
             {
-              text: 'About',
-              to: '/about',
+              text: 'Modules',
+              to: '/modules',
+            },
+            {
+              text: 'Showcase',
+              to: '/showcase',
             },
             {
               text: 'Pro',
               to: '/pro',
             },
-            {
-              text: 'Contact',
-              to: '/contact',
-            },
-            // {
-            //   text: "Showcase",
-            //   to: "/showcase",
-            // },
             // {
             //   text: "Changelog",
             //   to: "/changelog",
-            // },
-            // {
-            //   text: "Star on GitHub",
-            //   href: "https://github.com/nuxtify-dev/nuxtify-base",
-            //   openInNew: true,
             // },
           ],
         },
@@ -157,11 +156,24 @@ export default defineNuxtConfig({
             //   text: "Articles",
             //   to: "/articles",
             // },
-            // {
-            //   text: "Marketing for Devs",
-            //   href: "https://quietstartup.com",
-            //   openInNew: true,
-            // },
+            {
+              text: 'Marketing for Devs',
+              href: 'https://quietstartup.com',
+              openInNew: true,
+            },
+          ],
+        },
+        {
+          title: 'Me',
+          links: [
+            {
+              text: 'About',
+              to: '/about',
+            },
+            {
+              text: 'Contact',
+              to: '/contact',
+            },
           ],
         },
       ],
@@ -194,6 +206,9 @@ export default defineNuxtConfig({
   routeRules: {
     // Redirects
     '/cms': {
+      redirect: { to: '/pro', statusCode: 301 },
+    },
+    '/early-access': {
       redirect: { to: '/pro', statusCode: 301 },
     },
   },
