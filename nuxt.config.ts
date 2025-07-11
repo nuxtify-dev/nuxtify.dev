@@ -26,7 +26,7 @@ export default defineNuxtConfig({
   },
   posthog: {
     publicKey: 'phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I',
-    host: 'https://us.i.posthog.com',
+    host: 'https://p.nuxtify.dev',
     disabled: import.meta.env.NODE_ENV === 'development',
     clientOptions: {
       person_profiles: 'always',
