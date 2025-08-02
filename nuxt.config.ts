@@ -46,7 +46,7 @@ export default defineNuxtConfig({
       name: 'Nuxtify',
       domain: 'nuxtify.dev',
       tagline:
-        'Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter.',
+        'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit.',
       logo: {
         lightUrl: '/img/nuxtify-logo-light.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
         darkUrl: '/img/nuxtify-logo-dark.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
@@ -62,7 +62,7 @@ export default defineNuxtConfig({
     // Announcement
     announcement: {
       show: false,
-      message: 'Launch your marketing site in minutes with Nuxtify!',
+      message: 'Launch your product in minutes with Nuxtify!',
       buttonText: 'Try For Free',
       buttonUrl: '/early-access',
     },
@@ -199,7 +199,7 @@ export default defineNuxtConfig({
     url: 'https://nuxtify.dev',
     name: 'Nuxtify',
     description:
-      'Launch your marketing site in minutes with a fully-customizable, deploy anywhere Nuxt starter. Powered by an open source core.',
+      'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit. Powered by an open source core.',
   },
 
   // Route rules
