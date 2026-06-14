@@ -5,6 +5,12 @@ export default defineNuxtConfig({
     },
   },
 
+  linkChecker: {
+    skipInspections: [
+      'link-text',
+    ],
+  },
+
   ogImage: {
     enabled: false,
   },
