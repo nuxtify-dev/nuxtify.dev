@@ -58,7 +58,7 @@ export default defineAppConfig({
       secondary: [
         {
           text: 'View on GitHub',
-          href: 'https://github.com/nuxtify-dev/pages',
+          href: 'https://github.com/nuxtify-dev/cms',
           icon: 'mdi-github',
           openInNew: true,
         },
