@@ -31,34 +31,32 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2026-06-14',
 
-  // nitro: {
-  //   cloudflare: {
-  //     pages: {
-  //       routes: {
-  //         exclude: [
-  //           '/articles/*',
-  //           '/topics/*',
-  //           '/contributors/*',
-  //         ],
-  //       },
-  //     },
-  //   },
-  //   prerender: {
-  //     routes: [
-  //       '/',
-  //       '/topics',
-  //       '/contributors',
-  //       'robots.txt',
-  //     ],
-  //     crawlLinks: true,
-  //   },
-  // },
+  nitro: {
+    preset: 'cloudflare_module',
+    cloudflare: {
+      deployConfig: true,
+      nodeCompat: true,
+      wrangler: {
+        name: process.env.NAME,
+        observability: { enabled: true },
+      },
+    },
+    prerender: {
+      routes: [
+        '/',
+        '/topics',
+        '/contributors',
+        'robots.txt',
+      ],
+      crawlLinks: true,
+    },
+  },
 
   hub: {
     db: {
       dialect: 'sqlite',
       driver: 'd1',
-      connection: { databaseId: '' },
+      connection: { databaseId: process.env.DATABASE_ID },
     },
   },
 
