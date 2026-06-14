@@ -14,21 +14,6 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
-  compatibilityDate: '2026-06-14',
-
-  a11y: {
-    logIssues: false,
-  },
-
-  eslint: {
-    config: {
-      stylistic: {
-        commaDangle: 'always-multiline',
-        braceStyle: '1tbs',
-      },
-    },
-  },
-
   site: {
     url: 'https://nuxtify.dev',
     name: 'Nuxtify',
@@ -36,10 +21,15 @@ export default defineNuxtConfig({
       'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit. Powered by an open source core.',
   },
 
-  sitemap: {
-    zeroRuntime: true,
-    exclude: getExcludedRoutes(),
+  routeRules: {
+    '/**': { isr: true },
+    '/articles/**': { isr: true },
+    '/topics/**': { isr: true },
+    '/contributors/**': { isr: true },
+    ...redirects,
   },
+
+  compatibilityDate: '2026-06-14',
 
   // nitro: {
   //   cloudflare: {
@@ -72,14 +62,6 @@ export default defineNuxtConfig({
     },
   },
 
-  routeRules: {
-    '/**': { isr: true },
-    '/articles/**': { isr: true },
-    '/topics/**': { isr: true },
-    '/contributors/**': { isr: true },
-    ...redirects,
-  },
-
   vite: {
     optimizeDeps: {
       include: [
@@ -88,5 +70,23 @@ export default defineNuxtConfig({
         '@vue/devtools-kit',
       ],
     },
+  },
+
+  a11y: {
+    logIssues: false,
+  },
+
+  eslint: {
+    config: {
+      stylistic: {
+        commaDangle: 'always-multiline',
+        braceStyle: '1tbs',
+      },
+    },
+  },
+
+  sitemap: {
+    zeroRuntime: true,
+    exclude: getExcludedRoutes(),
   },
 })
