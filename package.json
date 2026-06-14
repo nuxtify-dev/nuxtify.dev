@@ -26,6 +26,7 @@
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
+    "crossws": "^0.4.6",
     "eslint": "^9.39.4",
     "markdownlint": "^0.41.0",
     "mdclint": "^0.1.2"
