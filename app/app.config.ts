@@ -23,7 +23,7 @@ export default defineAppConfig({
       message: 'Launch your product in minutes with Nuxtify!',
       buttonText: 'Get Early Access',
       buttonUrl: '/early-access',
-      exclude: ['/', '/early-access', '/founding-creators', '/founding-creators-thanks'],
+      exclude: ['/'],
     },
 
     // Navigation
@@ -44,10 +44,6 @@ export default defineAppConfig({
         {
           text: 'Docs',
           to: '/docs',
-        },
-        {
-          text: 'Pro',
-          to: '/pro',
         },
         // {
         //   text: "Wall of Love",
@@ -84,10 +80,6 @@ export default defineAppConfig({
             {
               text: 'Showcase',
               to: '/showcase',
-            },
-            {
-              text: 'Pro',
-              to: '/pro',
             },
             // {
             //   text: "Changelog",

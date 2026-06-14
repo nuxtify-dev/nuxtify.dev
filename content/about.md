@@ -1,0 +1,50 @@
+---
+title: About
+description: Nuxtify helps technical founders and developers build products people love.
+publishedAt: 2025-01-09T03:04:12Z
+updatedAt: 2026-06-14T00:00:00Z
+sitemap:
+  lastmod: 2026-06-14T00:00:00Z
+seo:
+  title: About, Mission, and Vision
+  description: Nuxtify is an independent, self-funded project developed by solo founder David Stack. Discover the story and vision behind the framework that helps technical founders and developers build products people love.
+---
+## What is Nuxtify?
+
+Nuxtify is a set of open source Nuxt modules that helps web developers stay organized, maintain focus, and _ship weirdly fast_.
+
+Each module comes pre-configured for speed, DX, and effortless customization.
+
+Nuxtify is entirely self-funded, and I continue to work on it in my spare time.
+
+## What's the plan for Nuxtify?
+
+My vision for Nuxtify is to be the most powerful, yet customizable site builder in the Nuxt/Vue ecosystem.
+
+As an indie dev and SaaS founder, I wanted to build something that I _loved using. I've tried dozens of website builders and none of them met my needs for customization, performance, and DX.
+
+So I over the past few years I built my own 🙃
+
+**And now I'm sharing it with you.**
+
+## How does Nuxtify sustain itself?
+
+The Nuxtify is completely open source and free to use!
+
+To help me sustainably work on the open source modules, please consider [sponsoring me on GitHub](https://github.com/sponsors/davidstackio).
+
+## Can you add feature XYZ?
+
+Possibly! Feel free to contact me with your suggestions, and I'll be happy to talk them over with you in private.
+
+## What's the best way to contact you?
+
+You can reach me by email at hello@nuxtify.dev.
+
+## How was Nuxtify.dev built?
+
+Nuxtify.dev is powered by... Nuxtify!
+
+It's a full-stack [Nuxt](https://nuxt.com/) web app that uses the [Vuetify](https://vuetifyjs.com/) component framework for the UI. All the content is stored in [Nuxt Content](https://content.nuxt.com/). The whole site is hosted, protected, and cached with [Cloudflare](https://www.cloudflare.com/).
+
+I do all the development, design, and marketing myself.
