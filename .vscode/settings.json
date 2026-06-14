@@ -1,8 +1,12 @@
 {
   "cSpell.words": [
+    "davidstack",
     "eiwuswev",
+    "nuxt",
     "nuxtify",
-    "portabletext"
+    "nuxtjs",
+    "portabletext",
+    "vuetify"
   ],
   "editor.defaultFormatter": "dbaeumer.vscode-eslint",
   "editor.codeActionsOnSave": {
