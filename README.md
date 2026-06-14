@@ -1,75 +1,27 @@
-# Nuxt Minimal Starter
+<div align=center>
+  <img src="./nuxtify-banner.png"/>
+</div>
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+# nuxtify.dev
 
-## Setup
+Welcome to the Nuxtify website repository available on [nuxtify.dev](https://nuxtify.dev).
 
-Make sure to install dependencies:
+[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxtify%20CMS-00DC82?labelColor=020420)](https://nuxtify.dev)
+
+## 🚀 Quick Start
+
+### 1. Install dependencies
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+### 2. Run the dev server
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## ⚖️ License
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+[MIT](https://github.com/nuxtify-dev/cms/blob/main/LICENSE)
