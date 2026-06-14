@@ -39,6 +39,8 @@ export default defineNuxtConfig({
       wrangler: {
         name: process.env.NAME,
         observability: { enabled: true },
+        preview_urls: false,
+        workers_dev: false,
       },
     },
     prerender: {
