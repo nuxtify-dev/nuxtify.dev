@@ -1,186 +1,34 @@
-import { siGithub } from 'simple-icons'
+import { redirects } from './redirects.config'
+import { getExcludedRoutes } from './sitemap.utils'
 
-const mdiGithub = siGithub.path
-
+// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  extends: ['../nuxtify-cms-layer'],
+  modules: [
+    '@nuxt/content',
+    '@nuxt/a11y',
+    '@nuxt/eslint',
+    // '@nuxt/hints',
+    '@nuxthub/core',
+    '@nuxtify/cms',
+  ],
+
+  devtools: { enabled: true },
+
+  compatibilityDate: '2026-06-14',
+
+  a11y: {
+    logIssues: false,
+  },
+
   eslint: {
     config: {
-      stylistic: true,
-    },
-  },
-
-  // Hosting
-  compatibilityDate: '2025-07-06',
-  nitro: {
-    preset: 'cloudflare_pages',
-  },
-
-  // Modules
-  modules: ['@nuxt/eslint'],
-
-  // Module config
-  sanity: {
-    projectId: 'eiwuswev',
-    apiVersion: '2024-01-08',
-  },
-
-  // Nuxtify
-  nuxtifyPages: {
-    // Brand
-    brand: {
-      name: 'Nuxtify',
-      domain: 'nuxtify.dev',
-      tagline:
-        'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit.',
-      logo: {
-        lightUrl: '/img/nuxtify-logo-light.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
-        darkUrl: '/img/nuxtify-logo-dark.png', // Recommended 5:1 aspect ratio (e.g. 400 x 80 px)
+      stylistic: {
+        commaDangle: 'always-multiline',
+        braceStyle: '1tbs',
       },
     },
-
-    // Email
-    email: {
-      general: 'hello@nuxtify.dev',
-      support: 'support@nuxtify.dev',
-    },
-
-    // Announcement
-    announcement: {
-      show: false,
-      message: 'Launch your product in minutes with Nuxtify!',
-      buttonText: 'Try For Free',
-      buttonUrl: '/early-access',
-    },
-
-    // Credits
-    credits: {
-      creator: {
-        name: 'David Stack',
-        domain: 'davidstack.io',
-      },
-      prependText: '© Nuxtify. Mindfully crafted with ❤️ by',
-      appendText: 'For web developers around the world. Powered by Nuxtify.',
-      showPoweredBy: false,
-    },
-
-    // Navigation
-    navigation: {
-      primary: [
-        {
-          text: 'About',
-          to: '/about',
-        },
-        {
-          text: 'Modules',
-          to: '/modules',
-        },
-        {
-          text: 'Showcase',
-          to: '/showcase',
-        },
-        {
-          text: 'Docs',
-          to: '/docs',
-        },
-        {
-          text: 'Pro',
-          to: '/pro',
-        },
-        // {
-        //   text: "Wall of Love",
-        //   to: "/testimonials",
-        // },
-        // {
-        //   text: "Features",
-        //   to: "/features",
-        // },
-      ],
-      secondary: [
-        {
-          text: 'View on GitHub',
-          href: 'https://github.com/nuxtify-dev/pages',
-          icon: mdiGithub,
-          openInNew: true,
-        },
-      ],
-      // Footer
-      altPrimary: [
-        {
-          title: 'Nuxtify',
-          links: [
-            // {
-            //   text: "Wall of Love",
-            //   to: "/testimonials",
-            // },
-            {
-              text: 'Modules',
-              to: '/modules',
-            },
-            {
-              text: 'Showcase',
-              to: '/showcase',
-            },
-            {
-              text: 'Pro',
-              to: '/pro',
-            },
-            // {
-            //   text: "Changelog",
-            //   to: "/changelog",
-            // },
-          ],
-        },
-        {
-          title: 'Learn',
-          links: [
-            {
-              text: 'Docs',
-              to: '/docs',
-            },
-            // {
-            //   text: "Articles",
-            //   to: "/articles",
-            // },
-            {
-              text: 'Marketing for Devs',
-              href: 'https://quietstartup.com',
-              openInNew: true,
-            },
-          ],
-        },
-        {
-          title: 'Me',
-          links: [
-            {
-              text: 'About',
-              to: '/about',
-            },
-            {
-              text: 'Contact',
-              to: '/contact',
-            },
-          ],
-        },
-      ],
-      altSecondary: [
-        // {
-        //   text: "Privacy",
-        //   to: "/privacy",
-        // },
-        // {
-        //   text: "Terms",
-        //   to: "/terms",
-        // },
-        // {
-        //   text: "Accessibility",
-        //   to: "/accessibility",
-        // },
-      ],
-    },
   },
 
-  // SEO
   site: {
     url: 'https://nuxtify.dev',
     name: 'Nuxtify',
@@ -188,14 +36,57 @@ export default defineNuxtConfig({
       'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit. Powered by an open source core.',
   },
 
-  // Route rules
-  routeRules: {
-    // Redirects
-    '/cms': {
-      redirect: { to: '/pro', statusCode: 301 },
+  sitemap: {
+    zeroRuntime: true,
+    exclude: getExcludedRoutes(),
+  },
+
+  // nitro: {
+  //   cloudflare: {
+  //     pages: {
+  //       routes: {
+  //         exclude: [
+  //           '/articles/*',
+  //           '/topics/*',
+  //           '/contributors/*',
+  //         ],
+  //       },
+  //     },
+  //   },
+  //   prerender: {
+  //     routes: [
+  //       '/',
+  //       '/topics',
+  //       '/contributors',
+  //       'robots.txt',
+  //     ],
+  //     crawlLinks: true,
+  //   },
+  // },
+
+  hub: {
+    db: {
+      dialect: 'sqlite',
+      driver: 'd1',
+      connection: { databaseId: '' },
     },
-    '/early-access': {
-      redirect: { to: '/pro', statusCode: 301 },
+  },
+
+  routeRules: {
+    '/**': { isr: true },
+    '/articles/**': { isr: true },
+    '/topics/**': { isr: true },
+    '/contributors/**': { isr: true },
+    ...redirects,
+  },
+
+  vite: {
+    optimizeDeps: {
+      include: [
+        '@unhead/schema-org/vue',
+        '@vue/devtools-core',
+        '@vue/devtools-kit',
+      ],
     },
   },
 })

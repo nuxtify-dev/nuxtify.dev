@@ -1,11 +1,12 @@
 {
   "cSpell.words": [
     "davidstack",
-    "eiwuswev",
+    "nitropack",
     "nuxt",
+    "nuxthub",
     "nuxtify",
     "nuxtjs",
-    "portabletext",
+    "unhead",
     "vuetify"
   ],
   "editor.defaultFormatter": "dbaeumer.vscode-eslint",
@@ -14,4 +15,7 @@
   },
   "geminicodeassist.chat.automaticScrolling": false,
   "geminicodeassist.enableTelemetry": false,
+  "editor.unicodeHighlight.allowedCharacters": {
+    "–": true
+  },
 }
