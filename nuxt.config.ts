@@ -17,26 +17,12 @@ export default defineNuxtConfig({
   },
 
   // Modules
-  modules: ['nuxt-posthog', '@nuxt/eslint'],
+  modules: ['@nuxt/eslint'],
 
   // Module config
   sanity: {
     projectId: 'eiwuswev',
     apiVersion: '2024-01-08',
-  },
-  posthog: {
-    publicKey: 'phc_w6QyYLJ7akAvh0Me7t47ICI0SRVzkYTttAb9QYTUR6I',
-    host: 'https://p.nuxtify.dev',
-    disabled: import.meta.env.NODE_ENV === 'development',
-    clientOptions: {
-      person_profiles: 'always',
-      session_recording: {
-        maskAllInputs: false,
-        maskInputOptions: {
-          password: true,
-        },
-      },
-    },
   },
 
   // Nuxtify
