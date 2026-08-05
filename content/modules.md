@@ -7,7 +7,7 @@ sitemap:
   lastmod: 2026-06-14T00:00:00Z
 ---
 
-Nuxtify is a collection of [Nuxt modules](https://nuxt.com/docs/guide/concepts/modules) that help you stay organized, maintain focus, and _ship weirdly fast_.
+Nuxtify is a collection of [Nuxt modules](https://nuxt.com/docs/guide/concepts/modules) that help you stay organized, maintain focus, and _ship reliably fast_.
 
 Once you add a Nuxtify module to a new or existing Nuxt project, you can use any of the components, composables, and other features instantly – no imports necessary. You can override these defaults with your own version at any time.
 
@@ -31,7 +31,7 @@ Provides a powerful, file-based content management system for your site.
 
 ### [**Nuxtify Pages**](https://github.com/nuxtify-dev/pages)
 
-Provides single and multi-page website building blocks so you can _ship weirdly fast_.
+Provides single and multi-page website building blocks so you can _ship reliably fast_.
 
 - **Flexible layouts.** Easily switch between different page structures and alignments.
 - **Page-level components.** Includes an easy-to-customize header and footer.

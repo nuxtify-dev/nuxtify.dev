@@ -11,7 +11,7 @@ seo:
 ---
 ## What is Nuxtify?
 
-Nuxtify is a set of open source Nuxt modules that helps web developers stay organized, maintain focus, and _ship weirdly fast_.
+Nuxtify is a set of open source Nuxt modules that helps web developers stay organized, maintain focus, and _ship reliably fast_.
 
 Each module comes pre-configured for speed, DX, and effortless customization.
 

@@ -26,7 +26,7 @@ links:
 Launch Your Product in [Minutes]{.text-secondary}
 
 #description
-**Nuxtify** is a collection of Nuxt modules that help web developers stay organized, maintain focus, and ship weirdly fast. Pre-configured for speed, SEO, and effortless customization.
+**Nuxtify** is a collection of Nuxt modules that help web developers stay organized, maintain focus, and ship reliably fast. Pre-configured for speed, SEO, and effortless customization.
 ::
 
 ::PageBanner
