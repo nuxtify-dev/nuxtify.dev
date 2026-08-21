@@ -21,7 +21,7 @@ Nuxtify is entirely self-funded, and I continue to work on it in my spare time.
 
 My vision for Nuxtify is to be the most powerful, yet customizable site builder in the Nuxt/Vue ecosystem.
 
-As an indie dev and SaaS founder, I wanted to build something that I _loved using. I've tried dozens of website builders and none of them met my needs for customization, performance, and DX.
+As an indie dev and SaaS founder, I wanted to build something that I _loved_ using. I've tried dozens of website builders and none of them met my needs for customization, performance, and DX.
 
 So I over the past few years I built my own 🙃
 
@@ -29,7 +29,7 @@ So I over the past few years I built my own 🙃
 
 ## How does Nuxtify sustain itself?
 
-The Nuxtify is completely open source and free to use!
+Nuxtify is completely open source and free to use!
 
 To help me sustainably work on the open source modules, please consider [sponsoring me on GitHub](https://github.com/sponsors/davidstackio).
 
