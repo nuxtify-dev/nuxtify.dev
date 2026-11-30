@@ -17,7 +17,7 @@
     "@nuxt/hints": "^1.1.3",
     "@nuxthub/core": "^0.10.7",
     "@nuxtify/cms": "^0.3.1",
-    "better-sqlite3": "^12.10.1",
+    "better-sqlite3": "^13.2.0",
     "drizzle-kit": "^0.31.10",
     "drizzle-orm": "^0.45.2",
     "nuxt": "^4.4.8",
@@ -32,7 +32,6 @@
   },
   "allowScripts": {
     "esbuild": true,
-    "better-sqlite3": true,
     "@parcel/watcher": true,
     "unrs-resolver": true
   }
