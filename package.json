@@ -4,11 +4,13 @@
   "type": "module",
   "scripts": {
     "build": "nuxt build",
+    "check": "npm run lint:fix && npm run typecheck",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "typecheck": "nuxt typecheck"
   },
   "dependencies": {
     "@nuxt/a11y": "^1.0.0-alpha.1",
