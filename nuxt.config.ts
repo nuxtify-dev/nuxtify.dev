@@ -85,6 +85,14 @@ export default defineNuxtConfig({
     },
   },
 
+  nuxtifyCms: {
+    content: {
+      notes: {
+        enabled: false,
+      },
+    },
+  },
+
   sitemap: {
     zeroRuntime: true,
     exclude: getExcludedRoutes(),
