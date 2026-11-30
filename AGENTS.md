@@ -52,7 +52,6 @@ nuxtify.dev/
   - `@nuxthub/core`
   - `@nuxtify/cms`
 - **Database Engine:** NuxtHub configured with SQLite (`driver: 'd1'`, `dialect: 'sqlite'`).
-- **Route Rules & ISR:** Incremental Static Regeneration (`isr: true`) is enabled for all paths (`/**`, `/articles/**`, `/topics/**`, `/contributors/**`).
 
 ### Vuetify Theme Config (`vuetify.config.ts`)
 - **Theme Palette:**

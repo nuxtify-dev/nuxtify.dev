@@ -22,11 +22,6 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    '/**': { isr: true },
-    '/use-cases/**': { isr: true },
-    '/articles/**': { isr: true },
-    '/topics/**': { isr: true },
-    '/contributors/**': { isr: true },
     ...redirects,
   },
 
@@ -45,14 +40,11 @@ export default defineNuxtConfig({
       },
     },
     prerender: {
+      crawlLinks: true,
       routes: [
         '/',
-        '/use-cases',
-        '/topics',
-        '/contributors',
-        'robots.txt',
+        '/robots.txt',
       ],
-      crawlLinks: true,
     },
   },
 
