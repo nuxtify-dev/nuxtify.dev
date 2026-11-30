@@ -11,6 +11,14 @@ export const seoSchema = z.object({
   schemaOrg: defineSchemaOrgSchema(),
 })
 
+export const articleSchemaTypeEnum = z.enum([
+  'Article',
+  'BlogPosting',
+  'NewsArticle',
+  'TechArticle',
+  'SocialMediaPosting',
+])
+
 export const imageSchema = z.object({
   src: z.string(),
   alt: z.string(),
@@ -25,11 +33,6 @@ export const pageSchema = z.object({
   image: imageSchema.optional(),
   draft: z.boolean().default(false),
 }).merge(seoSchema)
-
-export const useCaseSchema = pageSchema.extend({
-  label: z.string().optional(),
-  related: z.array(z.string()).default([]).optional(),
-})
 
 export const contributorSchema = z.object({
   name: z.string(),
@@ -59,9 +62,28 @@ export const articleSchema = z.object({
   image: imageSchema.optional(),
   draft: z.boolean().default(false),
   topics: z.array(z.string()).default([]).optional(),
+  readTime: z.union([z.number(), z.string()]).optional(),
+  toc: z.boolean().default(true),
+  schemaType: articleSchemaTypeEnum.optional(),
 }).merge(seoSchema)
 
 export const topicSchema = z.object({
   image: imageSchema.optional(),
   draft: z.boolean().default(false),
 }).merge(seoSchema)
+
+export const docSchema = z.object({
+  icon: z.string().optional(),
+  publishedAt: z.union([z.string(), z.date()]).optional(),
+  updatedAt: z.union([z.string(), z.date()]).optional(),
+  image: imageSchema.optional(),
+  toc: z.boolean().default(true),
+  prevNext: z.boolean().default(true),
+  draft: z.boolean().default(false),
+  schemaType: articleSchemaTypeEnum.optional(),
+}).merge(seoSchema)
+
+export const useCaseSchema = pageSchema.extend({
+  label: z.string().optional(),
+  related: z.array(z.string()).default([]).optional(),
+})

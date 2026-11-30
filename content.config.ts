@@ -5,6 +5,7 @@ import {
   contributorSchema,
   articleSchema,
   topicSchema,
+  docSchema,
 } from './app/utils/contentSchemas'
 
 export default defineContentConfig({
@@ -14,13 +15,6 @@ export default defineContentConfig({
       type: 'page',
       source: '*.md',
       schema: pageSchema,
-    }),
-
-    // Use Cases
-    useCases: defineCollection({
-      type: 'page',
-      source: 'use-cases/*.md',
-      schema: useCaseSchema,
     }),
 
     // Contributors
@@ -42,6 +36,20 @@ export default defineContentConfig({
       type: 'page',
       source: 'topics/*.md',
       schema: topicSchema,
+    }),
+
+    // Documentation
+    docs: defineCollection({
+      type: 'page',
+      source: 'docs/**',
+      schema: docSchema,
+    }),
+
+    // Use Cases
+    useCases: defineCollection({
+      type: 'page',
+      source: 'use-cases/*.md',
+      schema: useCaseSchema,
     }),
   },
 })
