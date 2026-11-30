@@ -30,13 +30,85 @@ export default defineAppConfig({
     navigation: {
       primary: [
         {
-          text: 'About',
-          to: '/about',
+          title: 'Modules',
+          links: [
+            {
+              text: 'Nuxtify CMS',
+              description: 'File-based CMS, blog, and SEO foundation',
+              to: '/modules#nuxtify-cms',
+              icon: 'mdi-file-document-outline',
+            },
+            {
+              text: 'Nuxtify Pages',
+              description: 'Marketing site layouts, navigation, and sections',
+              to: '/modules#nuxtify-pages',
+              icon: 'mdi-page-layout-header-footer',
+            },
+            {
+              text: 'Nuxtify App',
+              description: 'SaaS and SPA starter with Firebase auth',
+              to: '/modules#nuxtify-app',
+              icon: 'mdi-application',
+            },
+            {
+              text: 'Nuxtify Core',
+              description: 'Shared Vuetify theme, UI, and composables',
+              to: '/modules#nuxtify-core',
+              icon: 'mdi-cube-outline',
+            },
+            {
+              text: 'All Modules',
+              description: 'Explore the full modular architecture',
+              to: '/modules',
+              icon: 'mdi-view-grid-outline',
+            },
+          ],
         },
         {
-          text: 'Modules',
-          to: '/modules',
+          title: 'Use Cases',
+          links: [
+            {
+              text: 'Indie Hackers',
+              description: 'Launch your product marketing site in an afternoon',
+              to: '/use-cases/indie-hackers',
+              icon: 'mdi-rocket-launch-outline',
+            },
+            {
+              text: 'SaaS',
+              description: 'High-converting product sites, blogs, and docs',
+              to: '/use-cases/saas',
+              icon: 'mdi-cloud-outline',
+            },
+            {
+              text: 'Agencies',
+              description: 'Repeatable, SEO-ready client websites on Nuxt',
+              to: '/use-cases/agencies',
+              icon: 'mdi-domain',
+            },
+            {
+              text: 'Creators',
+              description: 'Own your personal site, blog, and audience hub',
+              to: '/use-cases/creators',
+              icon: 'mdi-lightbulb-outline',
+            },
+            {
+              text: 'Freelancers',
+              description: 'Standout portfolios and faster Nuxt client builds',
+              to: '/use-cases/freelancers',
+              icon: 'mdi-briefcase-outline',
+            },
+            {
+              text: 'All Use Cases',
+              description: 'Startups, marketing teams, newsletters & more',
+              to: '/use-cases',
+              icon: 'mdi-compass-outline',
+            },
+          ],
         },
+        // {
+        //   text: "Features",
+        //   to: "/features",
+        // },
         {
           text: 'Showcase',
           to: '/showcase',
@@ -45,14 +117,6 @@ export default defineAppConfig({
           text: 'Docs',
           to: '/docs',
         },
-        // {
-        //   text: "Wall of Love",
-        //   to: "/testimonials",
-        // },
-        // {
-        //   text: "Features",
-        //   to: "/features",
-        // },
       ],
 
       secondary: [
