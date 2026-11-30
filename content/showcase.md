@@ -12,9 +12,7 @@ seo:
 ## [Nuxtify](https://github.com/nuxtify-dev/nuxtify.dev)
 _Marketing Site_
 
-Give your site superpowers.
-
-Yup, Nuxtify.dev is dogfooding... Nuxtify!
+Give your site superpowers. Yup, Nuxtify.dev is dogfooding... Nuxtify!
 
 ## [Quiet Startup](https://quietstartup.com/)
 _Blog_

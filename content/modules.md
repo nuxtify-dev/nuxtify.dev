@@ -17,7 +17,7 @@ Nuxtify helps you build faster, iterate smarter, and maintain consistency – wi
 
 ## Architecture
 
-Nuxtify is broken into two paths: marketing site modules and SaaS modules. Both paths are built on top of the **Nuxtify Core** module.
+Nuxtify is split into two paths: marketing site modules and SaaS modules. Both paths are built on top of the **Nuxtify Core** module.
 
 ## Marketing Site Modules
 
