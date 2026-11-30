@@ -81,7 +81,16 @@ export default defineNuxtConfig({
 
   nuxtifyCms: {
     content: {
+      articles: {
+        enabled: false,
+      },
+      contributors: {
+        enabled: false,
+      },
       notes: {
+        enabled: false,
+      },
+      topics: {
         enabled: false,
       },
     },
