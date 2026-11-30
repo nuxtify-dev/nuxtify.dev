@@ -87,9 +87,6 @@ export default defineNuxtConfig({
       contributors: {
         enabled: false,
       },
-      notes: {
-        enabled: false,
-      },
       topics: {
         enabled: false,
       },
