@@ -23,6 +23,7 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/**': { isr: true },
+    '/use-cases/**': { isr: true },
     '/articles/**': { isr: true },
     '/topics/**': { isr: true },
     '/contributors/**': { isr: true },
@@ -46,6 +47,7 @@ export default defineNuxtConfig({
     prerender: {
       routes: [
         '/',
+        '/use-cases',
         '/topics',
         '/contributors',
         'robots.txt',

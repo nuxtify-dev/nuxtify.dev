@@ -1,6 +1,7 @@
 import { defineContentConfig, defineCollection } from '@nuxt/content'
 import {
   pageSchema,
+  useCaseSchema,
   contributorSchema,
   articleSchema,
   topicSchema,
@@ -13,6 +14,13 @@ export default defineContentConfig({
       type: 'page',
       source: '*.md',
       schema: pageSchema,
+    }),
+
+    // Use Cases
+    useCases: defineCollection({
+      type: 'page',
+      source: 'use-cases/*.md',
+      schema: useCaseSchema,
     }),
 
     // Contributors

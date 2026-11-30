@@ -26,6 +26,11 @@ export const pageSchema = z.object({
   draft: z.boolean().default(false),
 }).merge(seoSchema)
 
+export const useCaseSchema = pageSchema.extend({
+  label: z.string().optional(),
+  related: z.array(z.string()).default([]).optional(),
+})
+
 export const contributorSchema = z.object({
   name: z.string(),
   jobTitle: z.string().optional(),

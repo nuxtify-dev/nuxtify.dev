@@ -78,6 +78,10 @@ export default defineAppConfig({
               to: '/modules',
             },
             {
+              text: 'Use Cases',
+              to: '/use-cases',
+            },
+            {
               text: 'Showcase',
               to: '/showcase',
             },
