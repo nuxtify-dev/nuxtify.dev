@@ -24,7 +24,8 @@
     "nuxt-og-image": "^6.10.4",
     "unhead": "^2.1.19",
     "vue": "^3.5.35",
-    "vue-router": "^5.1.0"
+    "vue-router": "^5.1.0",
+    "wrangler": "^4.169.1"
   },
   "devDependencies": {
     "crossws": "^0.4.6",
@@ -36,6 +37,7 @@
     "esbuild": true,
     "@parcel/watcher": true,
     "unrs-resolver": true,
-    "better-sqlite3": true
+    "better-sqlite3": true,
+    "workerd": true
   }
 }
