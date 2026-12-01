@@ -30,6 +30,7 @@ nuxtify.dev/
 ├── layers/cms/nuxt.config.ts      # CMS layer overrides (anchor links, linkChecker, ogImage)
 ├── public/                        # Static assets (favicon, logos)
 ├── content.config.ts              # Nuxt Content v3 collections
+├── docs-sync.json                 # Last synced release tag & date per Nuxtify module
 ├── eslint.config.mjs              # ESLint + mdclint rules
 ├── nuxt.config.ts                 # Modules, Nitro/Cloudflare Wrangler, NuxtHub D1, SEO/sitemap
 ├── redirects.config.ts            # Nitro routeRules redirects
