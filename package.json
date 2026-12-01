@@ -34,6 +34,7 @@
     "eslint": "^9.39.5",
     "markdownlint": "^0.42.2",
     "mdclint": "^0.1.2",
+    "oxc-parser": "^0.161.0",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.2.9"
   },
