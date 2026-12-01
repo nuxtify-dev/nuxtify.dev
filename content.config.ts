@@ -1,12 +1,12 @@
 import { defineContentConfig, defineCollection } from '@nuxt/content'
+import { z } from 'zod'
 import {
   pageSchema,
-  useCaseSchema,
   contributorSchema,
   articleSchema,
   topicSchema,
   docSchema,
-} from './app/utils/contentSchemas'
+} from '@nuxtify/cms/content'
 
 export default defineContentConfig({
   collections: {
@@ -49,7 +49,10 @@ export default defineContentConfig({
     useCases: defineCollection({
       type: 'page',
       source: 'use-cases/*.md',
-      schema: useCaseSchema,
+      schema: pageSchema.extend({
+        label: z.string().optional(),
+        related: z.array(z.string()).default([]).optional(),
+      }),
     }),
   },
 })
