@@ -1,5 +1,4 @@
 import { redirects } from './redirects.config'
-import { getExcludedRoutes } from './sitemap.utils'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -92,6 +91,5 @@ export default defineNuxtConfig({
 
   sitemap: {
     zeroRuntime: true,
-    exclude: getExcludedRoutes(),
   },
 })

@@ -24,8 +24,7 @@ nuxtify.dev/
 │   ├── app.config.ts              # Branding, nav menus, footer links, emails (`nuxtify` block)
 │   ├── components/
 │   │   └── FooterCustom.vue       # Custom footer use-case links
-│   ├── pages/use-cases/           # Use-case index and [slug] detail pages
-│   └── utils/contentSchemas.ts    # Zod schemas for content collections
+│   └── pages/use-cases/           # Use-case index and [slug] detail pages
 ├── content/                       # Markdown pages (*.md) and use-cases/*.md
 ├── layers/cms/nuxt.config.ts      # CMS layer overrides (anchor links, linkChecker, ogImage)
 ├── public/                        # Static assets (favicon, logos)
@@ -34,22 +33,21 @@ nuxtify.dev/
 ├── eslint.config.mjs              # ESLint + mdclint rules
 ├── nuxt.config.ts                 # Modules, Nitro/Cloudflare Wrangler, NuxtHub D1, SEO/sitemap
 ├── redirects.config.ts            # Nitro routeRules redirects
-├── sitemap.utils.ts               # Draft route exclusion helper for sitemap
 └── vuetify.config.ts              # Vuetify theme (#020420 / #00DC82) and component defaults (VBtn rounded: 0)
 ```
 
 ## Content Collections
 
-Defined in `content.config.ts` with Zod schemas in `app/utils/contentSchemas.ts`:
+Defined in `content.config.ts` using Zod schemas imported from `@nuxtify/cms/content`:
 
 - `pages` (`content/*.md`) — `pageSchema`
 - `contributors` (`content/contributors/*.md`) — `contributorSchema`
 - `articles` (`content/articles/*.md`) — `articleSchema`
 - `topics` (`content/topics/*.md`) — `topicSchema`
 - `docs` (`content/docs/**`) — `docSchema`
-- `useCases` (`content/use-cases/*.md`) — `useCaseSchema` (extends `pageSchema` with `label` and `related`)
+- `useCases` (`content/use-cases/*.md`) — extends `pageSchema` with `label` and `related`, and merges `createSeoSchema('useCases')`
 
-All collections merge `seoSchema` (`robots`, `sitemap`, `schemaOrg`) and support `draft: true`, which `sitemap.utils.ts` excludes from `sitemap.xml`. The CMS `notes` collection is disabled in `nuxt.config.ts`.
+All collections include `createSeoSchema` (`robots`, `sitemap`, `schemaOrg`) and support `draft: true`, which `@nuxtify/cms` automatically excludes from `sitemap.xml` in production. The CMS `articles` and `topics` collections are disabled in `nuxt.config.ts` (and `notes` is disabled by default).
 
 ## Conventions
 

@@ -1,11 +1,12 @@
 import { defineContentConfig, defineCollection } from '@nuxt/content'
 import { z } from 'zod'
 import {
-  pageSchema,
-  contributorSchema,
   articleSchema,
-  topicSchema,
+  contributorSchema,
+  createSeoSchema,
   docSchema,
+  pageSchema,
+  topicSchema,
 } from '@nuxtify/cms/content'
 
 export default defineContentConfig({
@@ -52,7 +53,7 @@ export default defineContentConfig({
       schema: pageSchema.extend({
         label: z.string().optional(),
         related: z.array(z.string()).default([]).optional(),
-      }),
+      }).merge(createSeoSchema('useCases')),
     }),
   },
 })
