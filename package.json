@@ -33,7 +33,9 @@
     "crossws": "^0.4.6",
     "eslint": "^9.39.5",
     "markdownlint": "^0.42.2",
-    "mdclint": "^0.1.2"
+    "mdclint": "^0.1.2",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.9"
   },
   "allowScripts": {
     "esbuild": true,
