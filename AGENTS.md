@@ -51,6 +51,6 @@ All collections include `createSeoSchema` (`robots`, `sitemap`, `schemaOrg`) and
 
 ## Conventions
 
-- **Code Style:** Enforced by ESLint (`always-multiline` comma-dangles, `1tbs` brace style, max 1 consecutive empty line, `import/order` warnings). Avoid `any` even though `@typescript-eslint/no-explicit-any` is off.
+- **Code Style:** Enforced by ESLint (`always-multiline` comma-dangles, `1tbs` brace style, max 1 consecutive empty line, `import/order` warnings). Avoid explicit `any`.
 - **Markdown (`content/**/*.md`):** Validated by `mdclint` (`preset: 'mdc'`). Use underscores (`_`) for italics/emphasis (`MD049`). MDC Vue components (e.g., `::PageHero`, `::v-alert{color="green"}`) are supported.
 - **Branding & Navigation:** Update site branding, nav dropdowns, footer links, and contact emails under `nuxtify` in `app/app.config.ts`. When adding or renaming use cases, also update `app/components/FooterCustom.vue` and the `Use Cases` nav dropdown in `app/app.config.ts`.

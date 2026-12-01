@@ -8,7 +8,6 @@ export default withNuxt({
     'import/order': 'warn',
     '@stylistic/no-multiple-empty-lines': ['error', { max: 1 }],
     'vue/comma-dangle': ['error', 'always-multiline'],
-    '@typescript-eslint/no-explicit-any': 'off',
   },
 })
   .append(await mdcLint({
