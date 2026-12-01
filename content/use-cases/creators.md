@@ -5,7 +5,6 @@ description: Own your personal site, blog, and audience hub with a fast, Markdow
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
 updatedAt: 2026-11-30T00:00:00Z
-draft: false
 related:
   - newsletters
   - indie-hackers
