@@ -15,11 +15,19 @@ Nuxtify is a set of open source Nuxt modules that helps web developers stay orga
 
 Each module comes pre-configured for speed, DX, and effortless customization.
 
+## Who built Nuxtify?
+
+Hi, I'm [David Stack](/contributors/david-stack) 👋 a solo founder and full-stack developer.
+
+I created Nuxtify to give myself a clean, reusable foundation for launching new Nuxt apps.
+
+I've been _using_ open source software for years, and wanted to give back to the community that has given me so much. So I decided to open source the core of my projects, which is now Nuxtify.
+
 Nuxtify is entirely self-funded, and I continue to work on it in my spare time.
 
 ## What's the plan for Nuxtify?
 
-My vision for Nuxtify is to be the most powerful, yet customizable site builder in the Nuxt/Vue ecosystem.
+My vision for Nuxtify is to be the most powerful, yet customizable site builder in the Nuxt & Vue ecosystem.
 
 As an indie dev and SaaS founder, I wanted to build something that I _loved_ using. I've tried dozens of website builders and none of them met my needs for customization, performance, and DX.
 
@@ -44,6 +52,8 @@ You can reach me by email at hello@nuxtify.dev.
 ## How was Nuxtify.dev built?
 
 Nuxtify.dev is powered by... Nuxtify!
+
+See the [source code here](https://github.com/nuxtify-dev/nuxtify.dev).
 
 It's a full-stack [Nuxt](https://nuxt.com/) web app that uses the [Vuetify](https://vuetifyjs.com/) component framework for the UI. All the content is stored in [Nuxt Content](https://content.nuxt.com/). The whole site is hosted, protected, and cached with [Cloudflare](https://www.cloudflare.com/).
 

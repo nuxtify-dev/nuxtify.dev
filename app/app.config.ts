@@ -138,12 +138,12 @@ export default defineAppConfig({
             //   to: "/testimonials",
             // },
             {
-              text: 'Modules',
-              to: '/modules',
+              text: 'About',
+              to: '/about',
             },
             {
-              text: 'Use Cases',
-              to: '/use-cases',
+              text: 'Modules',
+              to: '/modules',
             },
             {
               text: 'Showcase',
@@ -174,11 +174,11 @@ export default defineAppConfig({
           ],
         },
         {
-          title: 'Me',
+          title: 'Maintainer',
           links: [
             {
-              text: 'About',
-              to: '/about',
+              text: 'David Stack',
+              to: '/contributors/david-stack',
             },
             {
               text: 'Contact',
@@ -207,7 +207,7 @@ export default defineAppConfig({
         domain: 'davidstack.io',
       },
       prependText: '© Nuxtify. Mindfully crafted with ❤️ by',
-      appendText: 'For web developers around the world. Powered by Nuxtify.',
+      appendText: 'Released under the MIT License for developers around the world.',
       showPoweredBy: false,
     },
   },
