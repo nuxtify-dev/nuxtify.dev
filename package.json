@@ -18,7 +18,7 @@
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/hints": "^1.1.6",
     "@nuxthub/core": "^0.10.13",
-    "@nuxtify/cms": "^0.4.0",
+    "@nuxtify/cms": "^0.4.2",
     "better-sqlite3": "^13.2.0",
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4",
