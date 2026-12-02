@@ -1,5 +1,16 @@
 {
   "name": "nuxtify-dev",
+  "description": "Official Nuxtify website and docs—a live @nuxtify/cms reference built with Nuxt Content and NuxtHub.",
+  "keywords": [
+    "nuxt",
+    "nuxtify",
+    "nuxtify-cms",
+    "nuxt-content",
+    "nuxt-seo",
+    "nuxthub",
+    "vuetify",
+    "documentation"
+  ],
   "private": true,
   "type": "module",
   "scripts": {
