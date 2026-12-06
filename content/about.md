@@ -17,7 +17,7 @@ Each module comes pre-configured for speed, DX, and effortless customization.
 
 ## Who built Nuxtify?
 
-Hi, I'm [David Stack](/contributors/david-stack) 👋 a solo founder and full-stack developer.
+Hi, I'm [David Stack](/contributors/david-stack) 👋 a solo founder and full-stack software engineer.
 
 I created Nuxtify to give myself a clean, reusable foundation for launching new Nuxt apps.
 

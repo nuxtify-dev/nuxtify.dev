@@ -1,7 +1,7 @@
 ---
 name: David Stack
 jobTitle: Creator & Maintainer of Nuxtify
-description: David Stack is a full-stack developer, solo founder, and the creator of Nuxtify—an open source ecosystem of Nuxt modules for building fast, customizable websites and apps.
+description: David Stack is a full-stack software engineer, solo founder, and the creator of Nuxtify—an open source ecosystem of Nuxt modules for building fast, customizable websites and apps.
 image:
   src: /img/180x180-david-stack.webp
   alt: David Stack
@@ -16,9 +16,9 @@ sitemap:
   lastmod: 2026-11-30T20:08:00Z
 ---
 
-David Stack is a full-stack developer, solo founder, and the creator and maintainer of Nuxtify.
+David Stack is an experienced full-stack software engineer, solo founder, and the creator and maintainer of Nuxtify.
 
-After trying dozens of website builders and starters that fell short on customization, performance, and developer experience, he built his own reusable foundation for launching new [Nuxt](https://nuxt.com/) projects—and decided to open source it as Nuxtify to give back to the Vue and Nuxt community.
+After trying dozens of website builders and starters that fell short on customization, performance, and DX, he built his own reusable foundation for launching new [Nuxt](https://nuxt.com/) projects—and decided to open source it as Nuxtify to give back to the Vue and Nuxt community.
 
 With a background spanning product design, full-stack web development, and digital marketing, David builds open source modules and independent products that remove repetitive boilerplate so developers and technical founders can stay focused and _ship reliably fast_.
 
