@@ -63,8 +63,8 @@ description: Everything a SaaS marketing site needs today, with modular room to 
 
     ::PageCard
     ---
-    title: Optional SaaS SPA Skeleton
-    description: Building your app in Nuxt too? `@nuxtify/app` adds Firebase/Vuefire authentication, sign-in/sign-up flows, and an admin app shell.
+    title: Optional SaaS App Module
+    description: "Building your app in Nuxt too? [`@nuxtify/app`](/modules/app) is being rebuilt with Better Auth and Drizzle ORM for authentication, account flows, and an app shell."
     link:
       prependIcon: mdi-application-cog
     ---
@@ -91,7 +91,7 @@ description: Separate marketing velocity from product complexity while staying i
         Because Nuxtify is a full Nuxt app with Vuetify, you can embed interactive ROI calculators, pricing toggles, and live mini-demos directly inside your Markdown landing pages.
     - title: Share brand identity with `@nuxtify/app`
       description: |
-        If you want a unified Nuxt stack across both marketing and app, pair `@nuxtify/cms` with `@nuxtify/app` for consistent Vuetify theming, auth pages, and user account scaffolding.
+        If you want a unified Nuxt stack across both marketing and app, pair [`@nuxtify/cms`](/modules/cms) with [`@nuxtify/app`](/modules/app) for consistent Vuetify theming, auth pages, and user account scaffolding.
   ---
   ::
 :::
@@ -105,7 +105,7 @@ title: Frequently Asked Questions
   questions:
     - question: How is Nuxtify different from typical SaaS boilerplates?
       answer: |
-        Most SaaS boilerplates lock you into a single monolithic stack for auth, billing, ORM, and marketing. Nuxtify splits marketing modules (`@nuxtify/cms`, `@nuxtify/pages`) from SaaS app modules (`@nuxtify/app`) so you only adopt the pieces that fit your architecture.
+        Most SaaS boilerplates lock you into a single monolithic stack for auth, billing, ORM, and marketing. Nuxtify splits marketing modules ([`@nuxtify/cms`](/modules/cms), [`@nuxtify/pages`](/modules/pages)) from SaaS app modules ([`@nuxtify/app`](/modules/app)) so you only adopt the pieces that fit your architecture.
     - question: Can Nuxtify host our product documentation too?
       answer: |
         Yes. Nuxtify includes a built-in `docs` system with sidebar navigation, category tabs, mobile navigation, table of contents, prev/next links, and `TechArticle` JSON-LD schema.

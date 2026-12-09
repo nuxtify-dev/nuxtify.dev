@@ -108,7 +108,7 @@ title: Frequently Asked Questions
         No. Nuxtify powers your website, signup pages, and web archive while staying **email-provider agnostic**. You use your preferred email service provider to manage subscribers and send campaigns.
     - question: How do I hook up my email provider to Nuxtify?
       answer: |
-        You have two options: connect the built-in `EmailSubscribeForm` component from `@nuxtify/pages` to your provider's subscribe endpoint (or a Nuxt `server/` API route), or embed your provider's native form directly in Markdown.
+        You have two options: connect the built-in `EmailSubscribeForm` component from [`@nuxtify/pages`](/modules/pages) to your provider's subscribe endpoint (or a Nuxt `server/` API route), or embed your provider's native form directly in Markdown.
     - question: Can I keep certain issues unlisted or publish on a schedule?
       answer: |
         Yes. Use `draft: true` to hide unfinished issues and exclude them from the sitemap, or set a future `publishedAt` date to schedule when an issue goes live on the site.

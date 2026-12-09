@@ -46,7 +46,7 @@ description: Spend billable hours on what makes each project unique, not re-solv
     ::PageCard
     ---
     title: Zero Setup Friction
-    description: Add `@nuxtify/cms` to a fresh Nuxt project and get responsive layouts, header/footer navigation, and Markdown content routing immediately.
+    description: "Add [`@nuxtify/cms`](/modules/cms) to a fresh Nuxt project and get responsive layouts, header/footer navigation, and Markdown content routing immediately."
     link:
       prependIcon: mdi-flash-outline
     ---
@@ -105,7 +105,7 @@ title: Frequently Asked Questions
   questions:
     - question: Is Nuxtify overkill for a simple 4-page freelance site?
       answer: |
-        Not at all. You can use `@nuxtify/pages` for simple multi-page sites, or install `@nuxtify/cms` and disable unused collections (like `notes`, `topics`, or `docs`) in `nuxt.config.ts` so the site stays lean.
+        Not at all. You can use [`@nuxtify/pages`](/modules/pages) for simple multi-page sites, or install [`@nuxtify/cms`](/modules/cms) and disable unused collections (like `notes`, `topics`, or `docs`) in `nuxt.config.ts` so the site stays lean.
     - question: Will my client sites all look identical?
       answer: |
         No. Vuetify's theming system (`vuetify.config.ts`), custom component defaults, and Nuxt's component overrides let you tailor colors, typography, spacing, and layouts to match each client's brand guidelines.

@@ -71,7 +71,7 @@ description: Nuxtify works like CSS cascading—rely on maintained defaults wher
     ::PageCard
     ---
     title: Start With Maintained Defaults
-    description: Install `@nuxtify/cms` as a standard Nuxt module. Layouts, navigation, content collections, docs, and technical SEO work immediately without copying dozens of template files into your repo.
+    description: "Install [`@nuxtify/cms`](/modules/cms) as a standard Nuxt module. Layouts, navigation, content collections, docs, and technical SEO work immediately without copying dozens of template files into your repo."
     link:
       prependIcon: mdi-layers-outline
     ---

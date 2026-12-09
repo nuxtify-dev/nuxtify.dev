@@ -55,5 +55,22 @@ export default defineContentConfig({
         related: z.array(z.string()).default([]).optional(),
       }).merge(createSeoSchema('useCases')),
     }),
+
+    // Modules
+    modules: defineCollection({
+      type: 'page',
+      source: 'modules/*.md',
+      schema: pageSchema.extend({
+        label: z.string().optional(),
+        packageName: z.string(),
+        order: z.number().default(99),
+        badge: z.string().optional(),
+        badgeColor: z.string().optional(),
+        icon: z.string().optional(),
+        docsUrl: z.string().optional(),
+        githubUrl: z.string().optional(),
+        playgroundUrl: z.string().optional(),
+      }).merge(createSeoSchema('modules')),
+    }),
   },
 })

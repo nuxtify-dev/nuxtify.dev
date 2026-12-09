@@ -38,27 +38,27 @@ export default defineAppConfig({
           links: [
             {
               text: 'Nuxtify CMS',
-              description: 'File-based CMS, blog, and SEO foundation',
-              to: '/modules#nuxtify-cms',
+              description: 'File-based CMS, blog, docs, and SEO foundation',
+              to: '/modules/cms',
               icon: 'mdi-file-document-outline',
             },
             {
               text: 'Nuxtify Pages',
               description: 'Marketing site layouts, navigation, and sections',
-              to: '/modules#nuxtify-pages',
+              to: '/modules/pages',
               icon: 'mdi-page-layout-header-footer',
-            },
-            {
-              text: 'Nuxtify App',
-              description: 'SaaS and SPA module with Firebase auth',
-              to: '/modules#nuxtify-app',
-              icon: 'mdi-application',
             },
             {
               text: 'Nuxtify Core',
               description: 'Shared Vuetify theme, UI, and composables',
-              to: '/modules#nuxtify-core',
+              to: '/modules/core',
               icon: 'mdi-cube-outline',
+            },
+            {
+              text: 'Nuxtify App',
+              description: 'SaaS application module (rewrite in progress)',
+              to: '/modules/app',
+              icon: 'mdi-application',
             },
             {
               text: 'All Modules',

@@ -82,7 +82,7 @@ description: All the polish of a dedicated publishing platform with the freedom 
   items:
     - title: Start with one page, grow into a media hub
       description: |
-        Launch a clean home page and bio today, then turn on articles, topics, notes, or contributor profiles whenever you are ready. Each collection in `@nuxtify/cms` can be enabled or disabled in `nuxt.config.ts`.
+        Launch a clean home page and bio today, then turn on articles, topics, notes, or contributor profiles whenever you are ready. Each collection in [`@nuxtify/cms`](/modules/cms) can be enabled or disabled in `nuxt.config.ts`.
     - title: Get discovered through organic search
       description: |
         Out-of-the-box sitemaps, `robots.txt`, reading time estimates, table of contents, and structured JSON-LD schema help your tutorials and essays rank cleanly without bolting on bloated SEO plugins.

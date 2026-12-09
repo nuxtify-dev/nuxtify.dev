@@ -11,7 +11,7 @@ seo:
 ---
 ## What is Nuxtify?
 
-Nuxtify is an open-source ecosystem of Nuxt modules. Its flagship module is `@nuxtify/cms`, the open-source Nuxt CMS built for humans and AI agents.
+Nuxtify is an open-source ecosystem of [Nuxt modules](/modules). Its flagship module is [`@nuxtify/cms`](/modules/cms), the open-source Nuxt CMS built for humans and AI agents.
 
 Each module is designed for long-term maintainability, local Git-based workflows, and clean single-file overrides on top of Nuxt and Vuetify. Read more about [the philosophy](/why-nuxtify).
 

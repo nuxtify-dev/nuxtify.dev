@@ -82,7 +82,7 @@ description: Keep your team focused on client-specific strategy and design inste
   items:
     - title: Standardize your agency stack
       description: |
-        Install `@nuxtify/cms` on any new or existing Nuxt project and immediately get layouts, page blocks, a Markdown-driven CMS, and Vuetify components. New developers—and AI coding agents—on your team can jump between client repos without re-learning a custom setup each time.
+        Install [`@nuxtify/cms`](/modules/cms) on any new or existing Nuxt project and immediately get layouts, page blocks, a Markdown-driven CMS, and Vuetify components. New developers—and AI coding agents—on your team can jump between client repos without re-learning a custom setup each time.
     - title: Ship content-rich sites without heavy CMS overhead
       description: |
         Use file-based content collections powered by Nuxt Content for marketing pages, articles, contributors, topics, and docs. Version content in Git alongside code, review copy changes in pull requests, and avoid fragile third-party CMS plugins.
@@ -114,7 +114,7 @@ title: Frequently Asked Questions
         Yes. Nuxtify is email-provider agnostic. You can connect the built-in `EmailSubscribeForm` component to your client's preferred endpoint or embed their existing provider's form directly.
     - question: How does Nuxtify handle ongoing module updates across client sites?
       answer: |
-        Because Nuxtify is distributed as versioned npm modules (`@nuxtify/cms`, `@nuxtify/pages`, `@nuxtify/core`), updating shared bug fixes and SEO improvements is as simple as bumping a package version rather than copying patches across repos.
+        Because Nuxtify is distributed as versioned npm modules ([`@nuxtify/cms`](/modules/cms), [`@nuxtify/pages`](/modules/pages), [`@nuxtify/core`](/modules/core)), updating shared bug fixes and SEO improvements is as simple as bumping a package version rather than copying patches across repos.
   ---
   ::
 :::

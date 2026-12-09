@@ -91,7 +91,7 @@ description: Less yak-shaving, more focus on your product, and complete freedom 
         Need free lead-magnet calculators, comparison pages, or programmatic SEO routes? Because Nuxtify is standard Nuxt + Vue, you can drop custom interactive tools right beside your Markdown pages.
     - title: Add SaaS app scaffolding when you need it
       description: |
-        Building your app in Vue too? Pair your marketing site with `@nuxtify/app` for a Firebase/Vuefire SPA skeleton with authentication and user account pages.
+        Building your app in Vue too? Follow the upcoming [`@nuxtify/app`](/modules/app) rewrite for a SaaS application shell with shared Vuetify theming and authentication scaffolding.
   ---
   ::
 :::

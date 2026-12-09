@@ -82,16 +82,16 @@ description: Start lean, stay fast, and keep full engineering ownership as your 
   items:
     - title: Keep engineers focused on the core product
       description: |
-        Instead of building navigation bars, sitemap generators, FAQ accordions, and blog schemas from scratch, install `@nuxtify/cms` and get a clean, TypeScript-backed foundation immediately.
+        Instead of building navigation bars, sitemap generators, FAQ accordions, and blog schemas from scratch, install [`@nuxtify/cms`](/modules/cms) and get a clean, TypeScript-backed foundation immediately.
     - title: Pivot positioning as fast as you learn
       description: |
         Early startup copy changes weekly. With local Markdown and pre-built page blocks, updating headlines, adding new use-case pages, or publishing a launch announcement is a quick edit and Git push.
     - title: Compound organic search early
       description: |
-        Startups that publish helpful technical content early build a huge distribution advantage. `@nuxtify/cms` gives you structured JSON-LD schema, XML sitemaps, reading times, and topic hubs right from day one.
+        Startups that publish helpful technical content early build a huge distribution advantage. [`@nuxtify/cms`](/modules/cms) gives you structured JSON-LD schema, XML sitemaps, reading times, and topic hubs right from day one.
     - title: Scale from marketing site to full web platform
       description: |
-        Add custom Nitro API endpoints, integrate your CRM or email provider, wire up programmatic SEO pages, or adopt `@nuxtify/app` for an authenticated SPA—all without throwing away your initial site.
+        Add custom Nitro API endpoints, integrate your CRM or email provider, wire up programmatic SEO pages, or follow [`@nuxtify/app`](/modules/app) for an authenticated app shell—all without throwing away your initial site.
   ---
   ::
 :::
