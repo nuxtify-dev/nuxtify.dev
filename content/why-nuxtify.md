@@ -3,9 +3,9 @@ title: Why Nuxtify?
 description: Generating code is cheap; maintaining it isn't. Learn why humans and AI coding agents build better, more maintainable sites on Nuxtify.
 showTitle: false
 publishedAt: 2026-12-08T00:00:00Z
-updatedAt: 2026-12-08T00:00:00Z
+updatedAt: 2026-12-09T00:00:00Z
 sitemap:
-  lastmod: 2026-12-08T00:00:00Z
+  lastmod: 2026-12-09T00:00:00Z
 seo:
   title: Why Nuxtify? The Website Framework for Humans and AI Agents
   description: Why use a website framework in the era of AI coding agents? Local Git files and typed CMS collections for your agent, versioned Nuxt modules you upgrade with npm, and Vuetify's established design system.
@@ -44,7 +44,7 @@ description: You can—and AI agents work better on Nuxtify. Pairing your coding
       description: |
         Every page, config file, and component override lives locally in Git—Markdown, TypeScript, and Vue. There is no opaque hosted dashboard hiding your content or structure.
 
-        Your coding agent (Claude Code, Antigravity, Codex, or whatever you prefer) reads your repository directly and authors against typed CMS collections and pre-built page blocks instead of creating dozens of fragile boilerplate files.
+        Your coding agent (Claude Code, Antigravity, Codex, or whatever you prefer) reads your repository directly and authors against typed CMS collections and pre-built page blocks instead of creating dozens of fragile boilerplate files. Start with the [Build with AI guide](/docs/getting-started/build-with-ai) or point your agent straight at [`/llms.txt`](/llms.txt).
     - title: 2. Generating code is cheap, maintaining it isn't
       description: |
         Prompting a custom marketing site, blog, and docs engine from scratch leaves you owning every line of layout, routing, table-of-contents, and SEO plumbing across every future release.
