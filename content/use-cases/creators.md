@@ -4,13 +4,13 @@ label: Creators
 description: Own your personal site, blog, and audience hub with a fast, Markdown-powered Nuxt setup you completely control.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - newsletters
   - indie-hackers
   - freelancers
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
   title: Nuxtify for Creators - Own Your Content, Blog, and Brand
   description: Build a lightning-fast creator website, blog, and audience hub with Nuxtify. Markdown content, built-in SEO, and zero platform lock-in.
@@ -21,11 +21,11 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: x-large
@@ -46,7 +46,7 @@ description: Spend your creative energy writing and building—not wrestling wit
     ::PageCard
     ---
     title: Write in Plain Markdown
-    description: Draft articles, notes, and landing pages in Markdown with MDC components. Keep every word backed up in Git—portable forever.
+    description: Draft articles, notes, and landing pages in plain Markdown with pre-built page blocks. Keep every word backed up in Git—portable forever.
     link:
       prependIcon: mdi-language-markdown-outline
     ---
@@ -88,7 +88,7 @@ description: All the polish of a dedicated publishing platform with the freedom 
         Out-of-the-box sitemaps, `robots.txt`, reading time estimates, table of contents, and structured JSON-LD schema help your tutorials and essays rank cleanly without bolting on bloated SEO plugins.
     - title: Embed interactive Vue components inside your posts
       description: |
-        Because Nuxtify runs on Nuxt Content and MDC, you can drop Vuetify components, calculators, demos, or custom callouts directly inside your Markdown posts.
+        Because Nuxtify runs on Nuxt Content and Vue, you can drop Vuetify components, calculators, demos, or custom callouts directly inside your Markdown posts.
     - title: Host for pennies—or free
       description: |
         Pre-render your site as static HTML or run it on edge platforms like Cloudflare. Skip recurring $30–$100/month website builder subscriptions and put that budget back into your work.
@@ -122,11 +122,11 @@ title: Frequently Asked Questions
 ::PageCta
 ---
 title: Claim Your Corner of the Web
-description: Clone the open-source starter and publish your first page today.
+description: Install the open-source modules and publish your first page on a site you own.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
   - text: View Showcase

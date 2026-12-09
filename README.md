@@ -4,7 +4,7 @@
 
 # nuxtify.dev
 
-Source code for the official [Nuxtify](https://nuxtify.dev) marketing and documentation website—built with [`@nuxtify/cms`](https://github.com/nuxtify-dev/cms) as a live reference implementation.
+Source code for the [Nuxtify](https://nuxtify.dev) marketing site and documentation built with [`@nuxtify/cms`](https://github.com/nuxtify-dev/cms) as a live reference implementation.
 
 [![Made with Nuxtify CMS](https://img.shields.io/badge/Made%20with-Nuxtify%20CMS-00DC82?labelColor=020420)](https://nuxtify.dev)
 [![📖 Docs](https://img.shields.io/badge/%F0%9F%93%96_Docs-nuxtify.dev-00DC82?labelColor=020420)](https://nuxtify.dev/docs)
@@ -18,7 +18,7 @@ This site demonstrates how to build and customize a production site with Nuxtify
 - **Custom Collections & Overrides:** Custom `useCases` collection extending `pageSchema` + `createSeoSchema()`, custom `FooterCustom.vue` component override, and Vuetify theme/default configuration
 - **Edge Deployment:** Deployed to Cloudflare Workers with [NuxtHub](https://hub.nuxt.com/) and Nitro prerendering
 
-Explore the live site: [Documentation](https://nuxtify.dev/docs) · [Modules](https://nuxtify.dev/modules) · [Showcase](https://nuxtify.dev/showcase)
+Explore the live site: [Why Nuxtify?](https://nuxtify.dev/why-nuxtify) · [Documentation](https://nuxtify.dev/docs) · [Modules](https://nuxtify.dev/modules) · [Showcase](https://nuxtify.dev/showcase)
 
 ## 🚀 Quick Start
 

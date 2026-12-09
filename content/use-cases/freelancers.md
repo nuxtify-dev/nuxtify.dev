@@ -1,19 +1,19 @@
 ---
 title: Nuxtify for Freelancers
 label: Freelancers
-description: Build a standout portfolio site and ship high-margin Nuxt client projects faster with reusable, open-source modules.
+description: Build a standout portfolio site and deliver high-margin Nuxt client projects on reusable, open-source modules.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - agencies
   - indie-hackers
   - creators
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
-  title: Nuxtify for Freelancers - Ship Portfolios and Client Sites Faster
-  description: Save weeks of setup on freelance web projects. Nuxtify gives independent developers pre-built Nuxt layouts, CMS collections, and SEO out of the box.
+  title: Nuxtify for Freelancers - Portfolios and Repeatable Client Sites
+  description: Skip the repetitive setup on freelance web projects. Nuxtify gives independent developers pre-built Nuxt layouts, CMS collections, and SEO out of the box.
 ---
 
 ::PageHero
@@ -21,7 +21,7 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
   - text: Explore Modules
@@ -31,10 +31,10 @@ links:
     size: x-large
 ---
 #title
-Win More Projects and Ship Them [Twice as Fast]{.text-secondary}
+Win More Projects on a [Repeatable Foundation]{.text-secondary}
 
 #description
-When you work solo, every hour spent wiring up sitemaps, responsive navbars, and blog pagination cuts into your margin. **Nuxtify** handles the repetitive foundation so you can deliver polished Nuxt websites on tight freelance timelines.
+When you work solo, every hour spent wiring up sitemaps, responsive navbars, and blog pagination cuts into your margin. **Nuxtify** handles the repetitive foundation so you—and your coding agent—can deliver polished Nuxt websites on tight freelance timelines.
 ::
 
 ::::PageSection
@@ -64,7 +64,7 @@ description: Spend billable hours on what makes each project unique, not re-solv
     ::PageCard
     ---
     title: Free, Open-Source Stack
-    description: No recurring boilerplate fees eating into your project budget. Customize the theme and components freely for both your own site and client builds.
+    description: No recurring template or licensing fees eating into your project budget. Customize the theme and components freely for both your own site and client builds.
     link:
       prependIcon: mdi-code-tags
     ---
@@ -82,13 +82,13 @@ description: Use the exact same toolkit to attract leads and to deliver client w
   items:
     - title: Launch your own portfolio and inbound blog
       description: |
-        Stand up a sharp personal site with service pages, case studies, and technical articles that attract organic leads. Update copy in Markdown and deploy in seconds without touching a clunky page builder.
+        Stand up a sharp personal site with service pages, case studies, and technical articles that attract organic leads. Update copy in Markdown and deploy cleanly without touching a clunky page builder.
     - title: Turn around client marketing sites quickly
       description: |
-        Start client builds with proven page sections (`PageHero`, `PageSection`, `PageGrid`, `PageSplitList`, `PageFaq`, `PageCta`) and swap in custom components only where the design calls for it.
+        Start client builds with pre-built layouts and page blocks and swap in custom components only where the design calls for it.
     - title: Keep every site easy to maintain
       description: |
-        TypeScript support, strict ESLint + `mdclint` checks, and clean Nuxt conventions mean you can return to a client site six months later and ship updates in minutes.
+        TypeScript support, strict ESLint + `mdclint` checks, and clean Nuxt conventions mean you can return to a client site six months later and make confident updates cleanly.
     - title: Deploy anywhere with low hosting costs
       description: |
         Pre-render static sites or run hybrid rendering on Cloudflare, Netlify, or Vercel. Clients love fast load times and predictable hosting bills.
@@ -122,15 +122,15 @@ title: Frequently Asked Questions
 ::PageCta
 ---
 title: Upgrade Your Freelance Toolkit
-description: Explore the modules and spin up your next project in minutes.
+description: Explore the modules and bring a reliable Nuxt foundation to your next project.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: large

@@ -4,15 +4,15 @@ label: Agencies
 description: Deliver fast, repeatable, SEO-ready client websites on Nuxt without rebuilding navigation, CMS plumbing, and page sections on every project.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - freelancers
   - marketing-teams
   - startups
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
-  title: Nuxtify for Agencies - Ship Client Sites Faster with Nuxt
+  title: Nuxtify for Agencies - Repeatable, SEO-Ready Client Sites
   description: Standardize client website delivery on open-source Nuxt modules. Pre-configured Vuetify theming, Nuxt Content CMS, and technical SEO out of the box.
 ---
 
@@ -21,7 +21,7 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
   - text: Explore Modules
@@ -31,10 +31,10 @@ links:
     size: x-large
 ---
 #title
-Deliver Client Sites in [Days, Not Weeks]{.text-secondary}
+Deliver Repeatable Client Sites [Without the Rebuilds]{.text-secondary}
 
 #description
-Stop rebuilding headers, footers, blogs, and SEO boilerplate for every client engagement. **Nuxtify** gives your agency a repeatable, open-source Nuxt foundation you can theme and override down to the last component.
+Stop rebuilding headers, footers, blogs, and SEO plumbing for every client engagement. **Nuxtify** gives your agency a repeatable, open-source Nuxt foundation you can theme and override down to the last component.
 ::
 
 ::::PageSection
@@ -45,8 +45,8 @@ description: One clean foundation across every project, with zero lock-in for yo
   :::PageGrid
     ::PageCard
     ---
-    title: Theme Per Client in Minutes
-    description: Swap brand colors, typography, logos, navigation, and Vuetify defaults instantly—no fighting rigid templates.
+    title: Theme Per Client Centrally
+    description: Swap brand colors, typography, logos, navigation, and Vuetify defaults cleanly in config—no fighting rigid templates.
     link:
       prependIcon: mdi-palette-outline
     ---
@@ -75,14 +75,14 @@ description: One clean foundation across every project, with zero lock-in for yo
 :::PageSection
 ---
 title: How Agencies Use Nuxtify
-description: Keep your team focused on client-specific strategy and design instead of boilerplate maintenance.
+description: Keep your team focused on client-specific strategy and design instead of repetitive plumbing.
 ---
   ::PageSplitList
   ---
   items:
     - title: Standardize your agency stack
       description: |
-        Install `@nuxtify/cms` on any new or existing Nuxt project and immediately get layouts, page blocks, a Markdown-driven CMS, and Vuetify components. New developers on your team can jump between client repos without re-learning a custom setup each time.
+        Install `@nuxtify/cms` on any new or existing Nuxt project and immediately get layouts, page blocks, a Markdown-driven CMS, and Vuetify components. New developers—and AI coding agents—on your team can jump between client repos without re-learning a custom setup each time.
     - title: Ship content-rich sites without heavy CMS overhead
       description: |
         Use file-based content collections powered by Nuxt Content for marketing pages, articles, contributors, topics, and docs. Version content in Git alongside code, review copy changes in pull requests, and avoid fragile third-party CMS plugins.
@@ -114,7 +114,7 @@ title: Frequently Asked Questions
         Yes. Nuxtify is email-provider agnostic. You can connect the built-in `EmailSubscribeForm` component to your client's preferred endpoint or embed their existing provider's form directly.
     - question: How does Nuxtify handle ongoing module updates across client sites?
       answer: |
-        Because Nuxtify is distributed as versioned npm modules (`@nuxtify/cms`, `@nuxtify/pages`, `@nuxtify/core`), updating shared bug fixes and SEO improvements is as simple as bumping a package version rather than copying boilerplate across repos.
+        Because Nuxtify is distributed as versioned npm modules (`@nuxtify/cms`, `@nuxtify/pages`, `@nuxtify/core`), updating shared bug fixes and SEO improvements is as simple as bumping a package version rather than copying patches across repos.
   ---
   ::
 :::
@@ -122,15 +122,15 @@ title: Frequently Asked Questions
 ::PageCta
 ---
 title: Build Your Next Client Site on Nuxtify
-description: Inspect the open-source modules and try the playground in minutes.
+description: Inspect the open-source modules and explore the docs to get started.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: large

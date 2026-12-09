@@ -4,13 +4,13 @@ label: Newsletters
 description: Build a fast, SEO-friendly newsletter archive and subscriber landing page you own—completely independent of your email service provider.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - creators
   - indie-hackers
   - marketing-teams
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
   title: Nuxtify for Newsletters - Own Your Archive and Signup Pages
   description: Launch a high-converting newsletter website and searchable web archive with Nuxtify. Email-provider agnostic, Markdown-powered, and built for organic SEO.
@@ -21,11 +21,11 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: x-large
@@ -46,7 +46,7 @@ description: Own your domain, your archive, and your subscriber experience from 
     ::PageCard
     ---
     title: Email Provider Agnostic
-    description: Switch between ConvertKit, Buttondown, Beehiiv, Mailchimp, or a custom endpoint anytime—your signup pages and archive stay untouched.
+    description: Switch between Kit, Buttondown, Beehiiv, Mailchimp, or a custom endpoint anytime—your signup pages and archive stay untouched.
     link:
       prependIcon: mdi-email-outline
     ---
@@ -64,7 +64,7 @@ description: Own your domain, your archive, and your subscriber experience from 
     ::PageCard
     ---
     title: Conversion-Ready Landing Pages
-    description: Pair dedicated signup pages, `PageCta` blocks, and the built-in `EmailSubscribeForm` with fast edge delivery to maximize conversions.
+    description: Pair dedicated signup pages, pre-built CTA blocks, and the built-in `EmailSubscribeForm` with fast edge delivery to maximize conversions.
     link:
       prependIcon: mdi-account-plus-outline
     ---
@@ -122,11 +122,11 @@ title: Frequently Asked Questions
 ::PageCta
 ---
 title: Build a Home Your Newsletter Owns Forever
-description: Start with Nuxtify and launch your archive and signup site in minutes.
+description: Start with Nuxtify and launch your archive and signup site on a foundation you own.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
   - text: Explore Modules

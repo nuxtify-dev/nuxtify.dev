@@ -1,19 +1,19 @@
 ---
 title: Nuxtify for Startups
 label: Startups
-description: Go from stealth to a fast, investor- and customer-ready web presence in days—without burning early engineering runway on website plumbing.
+description: Go from stealth to a fast, investor- and customer-ready web presence—without burning early engineering runway on website plumbing.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - saas
   - indie-hackers
   - marketing-teams
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
-  title: Nuxtify for Startups - Launch Fast Without Wasting Runway
-  description: Launch your startup website, launch blog, and docs in days with open-source Nuxtify modules. Fast performance, technical SEO, and zero vendor lock-in.
+  title: Nuxtify for Startups - Credible Marketing Sites Without Wasting Runway
+  description: Build your startup website, blog, and docs with open-source Nuxtify modules. Fast performance, technical SEO, and zero vendor lock-in.
 ---
 
 ::PageHero
@@ -21,11 +21,11 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: x-large
@@ -34,7 +34,7 @@ links:
 Move at Startup Speed Without Sacrificing [Craft]{.text-secondary}
 
 #description
-Early-stage teams can't afford to spend three weeks building a marketing site—or outgrow a flimsy no-code site right before launch. **Nuxtify** gives startups a production-grade Nuxt foundation that ships fast today and scales cleanly tomorrow.
+Early-stage teams can't afford to spend weeks building a marketing site—or outgrow a flimsy no-code site right before launch. **Nuxtify** gives startups a production-grade Nuxt foundation you—and your coding agents—can ship on today and maintain cleanly tomorrow.
 ::
 
 ::::PageSection
@@ -45,8 +45,8 @@ description: Protect your engineering runway while launching a website that buil
   :::PageGrid
     ::PageCard
     ---
-    title: Launch in Days, Iterate Daily
-    description: Ship your positioning, waitlist, and launch post immediately in Markdown, then tweak messaging in minutes as you learn from customers.
+    title: Iterate Copy Without Friction
+    description: Publish your positioning, waitlist, and launch post in plain Markdown, then refine messaging cleanly in Git as you learn from customers.
     link:
       prependIcon: mdi-speedometer
     ---
@@ -85,7 +85,7 @@ description: Start lean, stay fast, and keep full engineering ownership as your 
         Instead of building navigation bars, sitemap generators, FAQ accordions, and blog schemas from scratch, install `@nuxtify/cms` and get a clean, TypeScript-backed foundation immediately.
     - title: Pivot positioning as fast as you learn
       description: |
-        Early startup copy changes weekly. With Nuxt Content and MDC blocks, updating headlines, adding new use-case pages, or publishing a launch announcement is a quick Markdown edit and Git push.
+        Early startup copy changes weekly. With local Markdown and pre-built page blocks, updating headlines, adding new use-case pages, or publishing a launch announcement is a quick edit and Git push.
     - title: Compound organic search early
       description: |
         Startups that publish helpful technical content early build a huge distribution advantage. `@nuxtify/cms` gives you structured JSON-LD schema, XML sitemaps, reading times, and topic hubs right from day one.
@@ -121,12 +121,12 @@ title: Frequently Asked Questions
 
 ::PageCta
 ---
-title: Launch Your Startup Site This Week
+title: Build Your Startup Site on Nuxtify
 description: Grab the open-source modules and put your product in front of early adopters.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
   - text: Explore Modules

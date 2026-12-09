@@ -17,7 +17,7 @@ export default defineNuxtConfig({
     url: 'https://nuxtify.dev',
     name: 'Nuxtify',
     description:
-      'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit. Powered by an open source core.',
+      'The website framework for humans and AI agents. Built on Nuxt and Vuetify with typed CMS collections, pre-built layouts and page blocks, technical SEO, and an established design system.',
   },
 
   routeRules: {

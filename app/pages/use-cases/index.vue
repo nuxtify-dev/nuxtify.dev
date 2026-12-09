@@ -49,13 +49,13 @@ useContentPageSchema(
       </PageGrid>
 
       <PageCta
-        title="Ready to Ship Faster?"
+        title="Build on a Foundation That Grows with You"
         description="Start with the open-source Nuxtify modules and customize only what you need."
         variant="tonal"
         :links="[
           {
             text: 'Get Started',
-            href: 'https://github.com/nuxtify-dev/cms',
+            to: '/docs',
             appendIcon: 'mdi-arrow-right',
             size: 'large',
           },

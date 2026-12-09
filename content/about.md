@@ -2,18 +2,18 @@
 title: About
 description: Nuxtify helps technical founders and developers build products people love.
 publishedAt: 2025-01-09T03:04:12Z
-updatedAt: 2026-06-14T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 sitemap:
-  lastmod: 2026-06-14T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
   title: About, Mission, and Vision
   description: Nuxtify is an independent, self-funded project developed by solo founder David Stack. Discover the story and vision behind the framework that helps technical founders and developers build products people love.
 ---
 ## What is Nuxtify?
 
-Nuxtify is a set of open source Nuxt modules that helps web developers stay organized, maintain focus, and _ship reliably fast_.
+Nuxtify is an open-source ecosystem of Nuxt modules. Its flagship module is `@nuxtify/cms`, the open-source Nuxt CMS built for humans and AI agents.
 
-Each module comes pre-configured for speed, DX, and effortless customization.
+Each module is designed for long-term maintainability, local Git-based workflows, and clean single-file overrides on top of Nuxt and Vuetify. Read more about [the philosophy](/why-nuxtify).
 
 ## Who built Nuxtify?
 
@@ -31,7 +31,7 @@ My vision for Nuxtify is to be the most powerful, yet customizable site builder 
 
 As an indie dev and SaaS founder, I wanted to build something that I _loved_ using. I've tried dozens of website builders and none of them met my needs for customization, performance, and DX.
 
-So I over the past few years I built my own 🙃
+So over the past few years I built my own 🙃
 
 **And now I'm sharing it with you.**
 

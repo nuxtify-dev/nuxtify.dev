@@ -1,11 +1,11 @@
 ---
-title: "Nuxtify: The Progressive Product Framework"
-description: Launch your product in minutes with a fully-customizable, deploy anywhere Nuxt boilerplate. Powered by an open source core.
+title: "Nuxtify: The Website Framework for Humans and AI Agents"
+description: Build on a maintainable Nuxt and Vuetify foundation. Fully loaded with typed CMS collections, pre-built layouts and page blocks, technical SEO, and Vuetify's established design system.
 showTitle: false
 publishedAt: 2025-01-09T04:25:46Z
-updatedAt: 2026-06-14T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 sitemap:
-  lastmod: 2026-06-14T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 ---
 
 ::PageHero
@@ -13,103 +13,108 @@ sitemap:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
-  - text: Read the docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: x-large
 ---
 #title
-Launch Your Product in [Minutes]{.text-secondary}
+The Website Framework for [Humans and AI Agents]{.text-secondary}
 
 #description
-**Nuxtify** is a collection of Nuxt modules that help web developers stay organized, maintain focus, and ship reliably fast. Pre-configured for speed, SEO, and effortless customization.
+**Nuxtify** gives you and your coding agent a _maintainable_ website foundation built on Nuxt and Vuetify. Fully loaded with typed CMS collections, pre-built layouts and page blocks, technical SEO, and an established design system you control.
 ::
 
 ::PageBanner
 "Just start with one page, with a single focus. Write it and publish it, and then iterate on that." – Justin Jackson
 ::
 
-::PageSection
+::::PageSection
 ---
-title: Why Nuxtify?
-description: Shipped isn't shipped. Seen is shipped.
+title: Generating Code Is Cheap. Maintaining It Isn't.
+description: AI coding agents can scaffold a site in minutes. Nuxtify gives you—and your agent—a reliable foundation worth maintaining.
 ---
-Most products die quietly.
+  :::PageGrid
+    ::PageCard
+    ---
+    title: AI Agents Work Better on Nuxtify
+    description: All content, config, and component overrides live locally in Git. Your coding agent authors against typed CMS collections and pre-built page blocks instead of creating dozens of boilerplate files.
+    link:
+      prependIcon: mdi-file-code-outline
+    ---
+    ::
 
-Not with a bang, but with a whimper.
+    ::PageCard
+    ---
+    title: Versioned, Upgradeable Modules
+    description: Layout, content, and technical SEO plumbing stay inside standard Nuxt modules updated via `npm update`. Your repo stays small and focused on what is unique to your site.
+    link:
+      prependIcon: mdi-package-up
+    ---
+    ::
 
-A beautiful idea, withering on the vine. Not because it wasn't brilliant, but because no one noticed.
-
-**The #1 killer of products isn't that it couldn't be built, it's that there wasn't the proper marketing behind it.**
-
-Nuxtify is the antidote to unnoticed, helping you ship your product marketing site fast.
-
-A **marketing machine** that hums with the same passion you poured into your product. A machine that attracts, engages, and converts.
-
-Don't let your idea fade into obscurity.
-
-Launch a high-performing marketing site and **attract users from day one**.
-::
+    ::PageCard
+    ---
+    title: Established Design System
+    description: Powered by Vuetify with centralized global theming and cascading single-file overrides—so your site looks cohesive and stays accessible instead of looking like every other vibe-coded template.
+    link:
+      prependIcon: mdi-palette-outline
+    ---
+    ::
+  :::
+::::
 
 ::PageCta
 ---
-title: Give Your Website Superpowers
-description: Take a look at the source code today.
+title: Build on a Foundation That Grows with You
+description: Start with clean defaults, override only what you outgrow, and keep everything upgradeable.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
+    size: large
+  - text: Why Nuxtify?
+    to: /why-nuxtify
+    variant: text
+    appendIcon: mdi-chevron-right
     size: large
 ---
 ::
 
-::PageSection
+:::PageSection
 ---
 title: Frequently Asked Questions
 ---
   ::PageFaq
   ---
   questions:
-    - question: Couldn't I just code something myself?
+    - question: Why can't I just use an AI coding agent?
       answer: |
-        You certainly can!
+        You can—and **AI agents actually work better on Nuxtify**.
 
-        But do you _really_ want to recreate all the boring marketing logic from scratch?
+        1. **Clean local constraints:** All content, configuration, and overrides live locally in Git (Markdown, TypeScript, Vue). Your coding agent works against typed CMS collections and pre-built page blocks instead of creating dozens of fragile boilerplate files.
+        2. **Generating code is cheap, maintaining it isn't:** Keeping layout, content, and SEO plumbing inside versioned Nuxt modules means you get fixes and improvements via `npm update` instead of maintaining generated scaffolding forever.
+        3. **An established design system, not vibe-coded sameness:** Vuetify gives you accessible components and single-file global theming in `vuetify.config.ts`, so your site stays cohesive as you and your agent iterate.
+        4. **Invisible production details stay right:** Draft and scheduled-post exclusion from `sitemap.xml`, Schema.org JSON-LD, mobile navigation, and image optimization are solved once and maintained across releases.
 
-        - Call to actions
-        - Newsletter sign up logic
-        - All the different components and page sections
-        - SEO and security considerations
-        - And countless other things...
+        Read the [full philosophy](/why-nuxtify).
 
-        It'll push back your development schedule (and launch date) weeks or months.
-
-        Nuxtify has all this configured for you following best practices so you can focus on the fun stuff 😉
-
-    - question: Isn't this just another Nuxt starter?
+    - question: Isn't this just another Nuxt template?
       answer: |
-        Not quite... Nuxtify is different because it's specifically designed for developers to build marketing sites, with pre-built components and a modular architecture.
+        No. Cloned templates go stale the day you copy them, leaving you to own every layout file, SEO helper, and upgrade yourself.
 
-        You can add advanced components and features only when needed, saving you time and effort.
+        Nuxtify is installed as standard, versioned [Nuxt modules](/modules). You get pre-built page blocks, layouts, content schemas, and technical SEO out of the box, and you can override any component, layout, page, or composable with a single local file whenever you need something custom.
 
-        In contrast, existing SaaS starters and boilerplates require you to use whatever tech stack they selected. Yes, Nuxtify has some opinions, but there are fewer of them and they are less critical for your marketing site than for your primary product app.
-
-        Case in point: do you really care where the blog posts are stored, as long as you (or your marketing team) can easily work with them and the blog itself loads quickly?
-
-        **Your product likely requires a different stack from your marketing site** because the architecture is usually more complex.
-
-        Nuxtify frees up your time so you can focus on your product tech stack.
+        Everything you don't override stays upgradeable through a normal package update—and your repository stays small, readable, and focused on your actual product and content.
 
     - question: Can it only be used for my marketing site?
       answer: |
-        Nuxtify is designed to be extended.
-
-        This means you can easily add your own app logic on top of it.
+        Nuxtify is designed to be extended. Because it's a standard Nuxt module, you have full access to Nuxt's server routes, middleware, and ecosystem.
 
         - Wanna connect to a custom database? Go for it!
         - Add an AI chatbot? Sure!
@@ -124,7 +129,7 @@ title: Frequently Asked Questions
       answer: |
         Absolutely.
 
-        **Nuxtify is email provider agnostic.** This means can use whatever tool you prefer to stay in touch with your subscribers.
+        **Nuxtify is email provider agnostic.** This means you can use whatever tool you prefer to stay in touch with your subscribers.
 
         Functionally, this means you can either:
 
@@ -133,25 +138,17 @@ title: Frequently Asked Questions
 
     - question: What is the tech stack?
       answer: |
-        Nuxtify is built on a powerful and modern tech stack designed for speed and developer experience.
+        Nuxtify is built on a modern, proven stack designed for long-term maintainability and developer experience.
 
-        It leverages [Nuxt](https://nuxt.com/) (a performant and production-grade full-stack web framework) and [Vuetify](https://vuetifyjs.com/) (a robust and customizable UI component library).
+        It leverages [Nuxt](https://nuxt.com/) (a full-stack web framework), [Vuetify](https://vuetifyjs.com/) (an established, accessible UI component library), and [Nuxt Content](https://content.nuxt.com/) for local, typed Markdown content.
 
-        Out of the box, Nuxtify comes pre-configured with essential Nuxt modules and utility functions for [SEO](https://nuxtseo.com/), [image optimization](https://image.nuxt.com/), and more.
+        Out of the box, Nuxtify comes pre-configured with essential Nuxt modules and utilities for [SEO](https://nuxtseo.com/), [image optimization](https://image.nuxt.com/), and more.
 
-        You have complete freedom in choosing your [hosting provider](https://nuxt.com/deploy) and [rendering mode](https://nuxt.com/docs/guide/concepts/rendering) (SSR, SSG, SPA) - even down to the [specific route path](https://nuxt.com/docs/guide/concepts/rendering#hybrid-rendering) 🤯
-
-    - question: Is it really that much faster to build with?
-      answer: |
-        Yes! Nuxtify comes pre-configured with smart defaults, an intuitive developer experience, and dozens of pre-built components.*
-
-        Just update a few configuration settings, add some content, and you're ready to deploy 💪
-
-        \* tedious setup not included.
+        You have complete freedom in choosing your [hosting provider](https://nuxt.com/deploy) and [rendering mode](https://nuxt.com/docs/guide/concepts/rendering) (SSR, SSG, SPA)—even down to the [specific route path](https://nuxt.com/docs/guide/concepts/rendering#hybrid-rendering) 🤯
 
     - question: More questions?
       answer: |
         [Reach out](/contact) and I'll do my best to answer them!
   ---
   ::
-::
+:::

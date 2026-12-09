@@ -1,19 +1,19 @@
 ---
 title: Modules
-description: Explore the modular ecosystem of Nuxtify. From simple sites to SaaS apps, Nuxtify helps you build and scale faster.
+description: Explore the modular ecosystem of Nuxtify. From an open-source Nuxt CMS to layouts and SaaS foundations, build on versioned modules you can override cleanly.
 publishedAt: 2025-07-11T14:49:04Z
-updatedAt: 2026-06-14T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 sitemap:
-  lastmod: 2026-06-14T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 ---
 
-Nuxtify is a collection of [Nuxt modules](https://nuxt.com/docs/guide/concepts/modules) that help you stay organized, maintain focus, and _ship reliably fast_.
+Nuxtify is a collection of versioned [Nuxt modules](https://nuxt.com/docs/guide/concepts/modules) built for humans and AI coding agents—giving you a maintainable foundation without locking you into a rigid template.
 
-Once you add a Nuxtify module to a new or existing Nuxt project, you can use any of the components, composables, and other features instantly – no imports necessary. You can override these defaults with your own version at any time.
+Once you add a Nuxtify module to a new or existing Nuxt project, every component, layout, composable, and schema is immediately available—no boilerplate copying required. Whenever you outgrow a default, drop a same-named file in your project to override it while everything else stays upgradeable via `npm update`.
 
 **This unlocks a powerful way of working.**
 
-Nuxtify helps you build faster, iterate smarter, and maintain consistency – without sacrificing control or creativity.
+Your repository stays small, readable, and consistent—making it easier for both developers and AI coding agents to iterate without accumulating fragile scaffolding. Learn more about [the philosophy](/why-nuxtify).
 
 ## Architecture
 
@@ -23,15 +23,15 @@ Nuxtify is split into two paths: marketing site modules and SaaS modules. Both p
 
 ### [**Nuxtify CMS**](https://github.com/nuxtify-dev/cms)
 
-Provides a powerful, file-based content management system for your site.
+The flagship open-source Nuxt CMS built for humans and AI agents.
 
-- **Blogging engine.** Publish articles, manage contributors, and create topic hubs to maximize your content-driven SEO strategy. Manage content using Markdown, JSON, or YAML using [Nuxt Content](https://content.nuxt.com/).
-- **Pre-configured for speed and SEO.** Get a blazing-fast, advanced technical SEO foundation out of the box. Robots, sitemaps, schema.org, social share images, broken links, and more powered by [Nuxt SEO](https://nuxtseo.com/)
-- **Modular and extensible.** Use the pre-built page blocks and sections, granularly overriding them when you need something more custom.
+- **Local, typed content engine.** Author pages, docs, articles, contributors, and topic hubs in local Markdown with typed collections via [Nuxt Content](https://content.nuxt.com/)—easy for humans and coding agents to edit in Git.
+- **Technical SEO handled out of the box.** Draft and scheduled-post exclusion from `sitemap.xml`, robots rules, Schema.org JSON-LD, social share images, and broken-link checks powered by [Nuxt SEO](https://nuxtseo.com/).
+- **Modular and extensible.** Compose pages with pre-built layouts and page blocks, overriding individual components whenever you need custom behavior.
 
 ### [**Nuxtify Pages**](https://github.com/nuxtify-dev/pages)
 
-Provides single and multi-page website building blocks so you can _ship reliably fast_.
+Provides single and multi-page website layouts and navigation primitives on a consistent, upgradeable foundation.
 
 - **Flexible layouts.** Easily switch between different page structures and alignments.
 - **Page-level components.** Includes an easy-to-customize header and footer.

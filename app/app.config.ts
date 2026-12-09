@@ -5,7 +5,7 @@ export default defineAppConfig({
       name: 'Nuxtify',
       domain: 'nuxtify.dev',
       tagline:
-        'Launch your product in minutes with the fully-customizable, deploy anywhere Nuxt starter kit.',
+        'The website framework for humans and AI agents.',
       logo: {
         lightUrl: '/img/nuxtify-logo-light.png',
         darkUrl: '/img/nuxtify-logo-dark.png',
@@ -20,7 +20,7 @@ export default defineAppConfig({
     announcement: {
       show: false,
       chipText: '',
-      message: 'Launch your product in minutes with Nuxtify!',
+      message: 'Meet Nuxtify—the website framework for humans and AI agents.',
       buttonText: 'Get Early Access',
       buttonUrl: '/early-access',
       exclude: ['/'],
@@ -29,6 +29,10 @@ export default defineAppConfig({
     // Navigation
     navigation: {
       primary: [
+        {
+          text: 'Why Nuxtify?',
+          to: '/why-nuxtify',
+        },
         {
           title: 'Modules',
           links: [
@@ -46,7 +50,7 @@ export default defineAppConfig({
             },
             {
               text: 'Nuxtify App',
-              description: 'SaaS and SPA starter with Firebase auth',
+              description: 'SaaS and SPA module with Firebase auth',
               to: '/modules#nuxtify-app',
               icon: 'mdi-application',
             },
@@ -69,7 +73,7 @@ export default defineAppConfig({
           links: [
             {
               text: 'Indie Hackers',
-              description: 'Launch your product marketing site in an afternoon',
+              description: 'A maintainable marketing site and blog',
               to: '/use-cases/indie-hackers',
               icon: 'mdi-rocket-launch-outline',
             },
@@ -81,7 +85,7 @@ export default defineAppConfig({
             },
             {
               text: 'Agencies',
-              description: 'Repeatable, SEO-ready client websites on Nuxt',
+              description: 'Repeatable, SEO-ready client websites',
               to: '/use-cases/agencies',
               icon: 'mdi-domain',
             },
@@ -93,7 +97,7 @@ export default defineAppConfig({
             },
             {
               text: 'Freelancers',
-              description: 'Standout portfolios and faster Nuxt client builds',
+              description: 'Standout portfolios and repeatable client builds',
               to: '/use-cases/freelancers',
               icon: 'mdi-briefcase-outline',
             },
@@ -138,12 +142,12 @@ export default defineAppConfig({
             //   to: "/testimonials",
             // },
             {
-              text: 'About',
-              to: '/about',
+              text: 'Why Nuxtify?',
+              to: '/why-nuxtify',
             },
             {
-              text: 'Modules',
-              to: '/modules',
+              text: 'About',
+              to: '/about',
             },
             {
               text: 'Showcase',
@@ -161,6 +165,10 @@ export default defineAppConfig({
             {
               text: 'Docs',
               to: '/docs',
+            },
+            {
+              text: 'Modules',
+              to: '/modules',
             },
             // {
             //   text: "Articles",

@@ -1,19 +1,19 @@
 ---
 title: Nuxtify for Indie Hackers
 label: Indie Hackers
-description: Launch your product marketing site in an afternoon so you can spend your energy talking to users and iterating on your product.
+description: Build a fast, SEO-ready marketing site you can actually maintain—so you can spend your energy talking to users and iterating on your product.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - startups
   - saas
   - creators
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
-  title: Nuxtify for Indie Hackers - Ship Your Marketing Site Fast
-  description: Stop spending weeks coding landing pages from scratch. Nuxtify is built by an indie founder to help you launch fast, SEO-ready product sites in minutes.
+  title: Nuxtify for Indie Hackers - Build Your Product Marketing Site
+  description: Stop rebuilding landing pages from scratch for every project. Nuxtify is built by an indie founder to give you a fast, SEO-ready product site on Nuxt and Vuetify.
 ---
 
 ::PageHero
@@ -21,20 +21,20 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
-  - text: Read the Docs
-    to: /docs
+  - text: Why Nuxtify?
+    to: /why-nuxtify
     variant: text
     appendIcon: mdi-chevron-right
     size: x-large
 ---
 #title
-Ship Your Landing Page [This Weekend]{.text-secondary}
+Build a Marketing Site That [Grows With Your Product]{.text-secondary}
 
 #description
-Most indie products stall because marketing gets pushed to "later." **Nuxtify** was built by an indie founder so you can launch a fast, credible marketing site in hours—and get back to building what users pay for.
+Most indie products stall because marketing gets pushed to "later." **Nuxtify** was built by an indie founder so you—and your coding agent—can launch a fast, credible marketing site on a real Nuxt foundation and get back to building what users pay for.
 ::
 
 ::::PageSection
@@ -46,7 +46,7 @@ description: Shipped isn't shipped. Seen is shipped.
     ::PageCard
     ---
     title: Launch From One Markdown File
-    description: Compose your hero, feature sections, FAQs, and CTAs directly in Markdown using pre-built MDC components—no design paralysis required.
+    description: Compose your hero, feature sections, FAQs, and CTAs directly in plain Markdown using pre-built page blocks—no design paralysis required.
     link:
       prependIcon: mdi-rocket-launch-outline
     ---
@@ -75,7 +75,7 @@ description: Shipped isn't shipped. Seen is shipped.
 :::PageSection
 ---
 title: Why Indie Hackers Pick Nuxtify
-description: Less yak-shaving, more shipping, complete freedom to extend when an idea takes off.
+description: Less yak-shaving, more focus on your product, and complete freedom to extend when an idea takes off.
 ---
   ::PageSplitList
   ---
@@ -106,9 +106,9 @@ title: Frequently Asked Questions
     - question: Why not just use a no-code landing page builder?
       answer: |
         No-code builders are fine until you want custom interactive widgets, programmatic SEO pages, fast Core Web Vitals, Git-based workflows, or to stop paying monthly fees for every side project. With Nuxtify, you ship just as fast _and_ own the full Nuxt codebase.
-    - question: How long does it take to launch a first version?
+    - question: Why not just prompt an AI coding agent to build it from scratch?
       answer: |
-        If you know basic Nuxt and Markdown, you can install `@nuxtify/cms`, set your brand colors and nav in `app.config.ts` and `vuetify.config.ts`, write `content/index.md`, and deploy the same afternoon.
+        Generating a landing page is easy; maintaining layout, mobile navigation, sitemaps, and SEO schema across projects isn't. AI coding agents actually work better on Nuxtify because your content, config, and overrides live locally in Git with typed CMS collections and pre-built page blocks—so your repo stays small and upgradeable instead of piling up generated boilerplate.
     - question: Can I collect waitlist signups with my existing email tool?
       answer: |
         Yes. Nuxtify is email-provider agnostic—wire the built-in `EmailSubscribeForm` to your provider's API or embed their form straight into your page.
@@ -121,12 +121,12 @@ title: Frequently Asked Questions
 
 ::PageCta
 ---
-title: Stop Tweaking Boilerplate. Start Launching.
+title: Spend Less Time on Plumbing. More Time on Your Product.
 description: Grab the open-source Nuxtify modules and get your product in front of users.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
   - text: Explore Modules

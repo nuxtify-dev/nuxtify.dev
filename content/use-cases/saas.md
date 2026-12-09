@@ -4,16 +4,16 @@ label: SaaS
 description: Launch a high-converting SaaS marketing site, blog, and docs—and pair it with @nuxtify/app when you want a Nuxt SPA skeleton too.
 showTitle: false
 publishedAt: 2026-11-30T00:00:00Z
-updatedAt: 2026-11-30T00:00:00Z
+updatedAt: 2026-12-08T00:00:00Z
 related:
   - startups
   - indie-hackers
   - marketing-teams
 sitemap:
-  lastmod: 2026-11-30T00:00:00Z
+  lastmod: 2026-12-08T00:00:00Z
 seo:
   title: Nuxtify for SaaS - Marketing Sites, Docs, and App Modules
-  description: Ship your SaaS marketing site, SEO blog, and documentation fast with Nuxtify. Keep your product stack independent or extend with @nuxtify/app.
+  description: Build your SaaS marketing site, SEO blog, and documentation on a fast, maintainable Nuxt foundation. Keep your product stack independent or extend with @nuxtify/app.
 ---
 
 ::PageHero
@@ -21,7 +21,7 @@ seo:
 align: left
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-chevron-right
     size: x-large
   - text: Explore Modules
@@ -34,7 +34,7 @@ links:
 A SaaS Marketing Engine That [Converts From Day One]{.text-secondary}
 
 #description
-Your SaaS app deserves your deepest engineering focus—not your marketing site boilerplate. **Nuxtify** gives you the modular landing pages, SEO blog, and documentation engine to acquire customers, without dictating your product's backend stack.
+Your SaaS app deserves your deepest engineering focus—not maintaining custom marketing site plumbing. **Nuxtify** gives you the modular landing pages, SEO blog, and documentation engine to acquire customers, without dictating your product's backend stack.
 ::
 
 ::::PageSection
@@ -122,11 +122,11 @@ title: Frequently Asked Questions
 ::PageCta
 ---
 title: Give Your SaaS a Marketing Site Worthy of the Product
-description: Inspect the open-source modules and ship your site faster.
+description: Inspect the open-source modules and start building on a clean Nuxt foundation.
 variant: tonal
 links:
   - text: Get Started
-    href: https://github.com/nuxtify-dev/cms
+    to: /docs
     appendIcon: mdi-arrow-right
     size: large
   - text: Explore Modules
