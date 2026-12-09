@@ -196,6 +196,7 @@ export default defineAppConfig({
         },
       ],
       altSecondary: [
+        { text: 'MIT License', to: 'https://github.com/nuxtify-dev/nuxtify.dev/blob/main/LICENSE' },
         { text: 'llms.txt', to: '/llms.txt' },
         // { text: 'Privacy', to: '/privacy' },
         // { text: 'Terms', to: '/terms' },
