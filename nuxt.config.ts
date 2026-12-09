@@ -9,6 +9,7 @@ export default defineNuxtConfig({
     // '@nuxt/hints',
     '@nuxthub/core',
     '@nuxtify/cms',
+    'nuxt-ai-ready',
   ],
 
   devtools: { enabled: true },

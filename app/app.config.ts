@@ -196,6 +196,7 @@ export default defineAppConfig({
         },
       ],
       altSecondary: [
+        { text: 'llms.txt', to: '/llms.txt' },
         // { text: 'Privacy', to: '/privacy' },
         // { text: 'Terms', to: '/terms' },
         // { text: 'Accessibility', to: '/accessibility' },
