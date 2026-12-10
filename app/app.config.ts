@@ -1,6 +1,5 @@
 export default defineAppConfig({
   nuxtify: {
-    // Brand
     brand: {
       name: 'Nuxtify',
       domain: 'nuxtify.dev',
@@ -16,17 +15,14 @@ export default defineAppConfig({
       },
     },
 
-    // Announcement
     announcement: {
       show: false,
       chipText: '',
       message: 'Meet Nuxtify—the website framework for humans and AI agents.',
-      buttonText: 'Get Early Access',
-      buttonUrl: '/early-access',
-      exclude: ['/'],
+      buttonText: 'Get Started',
+      buttonUrl: '/docs',
     },
 
-    // Navigation
     navigation: {
       primary: [
         {
@@ -109,13 +105,9 @@ export default defineAppConfig({
             },
           ],
         },
-        // {
-        //   text: "Features",
-        //   to: "/features",
-        // },
         {
-          text: 'Demo',
-          to: '/demo',
+          text: 'Showcase',
+          to: '/showcase',
         },
         {
           text: 'Docs',
@@ -132,15 +124,10 @@ export default defineAppConfig({
         },
       ],
 
-      // Footer
       altPrimary: [
         {
           title: 'Nuxtify',
           links: [
-            // {
-            //   text: "Wall of Love",
-            //   to: "/testimonials",
-            // },
             {
               text: 'Why Nuxtify?',
               to: '/why-nuxtify',
@@ -208,13 +195,11 @@ export default defineAppConfig({
       ],
     },
 
-    // Email
     email: {
       general: 'hello@nuxtify.dev',
       support: 'support@nuxtify.dev',
     },
 
-    // Credits
     credits: {
       creator: {
         name: 'David Stack',
