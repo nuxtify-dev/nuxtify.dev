@@ -13,10 +13,10 @@
       "updatedAt": "2026-12-01"
     },
     "@nuxtify/cms": {
-      "tag": "v0.4.2",
-      "commit": "8949060",
-      "releaseDate": "2026-12-01",
-      "updatedAt": "2026-12-01"
+      "tag": "v0.4.3",
+      "commit": "d5d35e5",
+      "releaseDate": "2026-12-10",
+      "updatedAt": "2026-12-10"
     }
   }
 }
