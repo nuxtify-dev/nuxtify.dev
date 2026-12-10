@@ -6,7 +6,7 @@ export default defineNuxtConfig({
     '@nuxt/content',
     '@nuxt/a11y',
     '@nuxt/eslint',
-    // '@nuxt/hints',
+    '@nuxt/hints',
     '@nuxthub/core',
     '@nuxtify/cms',
     'nuxt-ai-ready',
