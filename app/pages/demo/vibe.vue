@@ -838,10 +838,10 @@ onBeforeUnmount(() => {
                     <div
                       v-for="file in nuxtifyFiles"
                       :key="file.path"
-                      class="d-flex align-center justify-space-between pa-2 rounded bg-white border text-body-2"
+                      class="d-flex flex-column flex-sm-row align-start align-sm-center justify-sm-between ga-1 ga-sm-3 px-3 py-2 rounded bg-white border text-body-2"
                     >
                       <code class="font-weight-bold text-primary">{{ file.path }}</code>
-                      <span class="text-caption text-medium-emphasis">{{ file.role }}</span>
+                      <span class="text-caption text-medium-emphasis text-sm-right">{{ file.role }}</span>
                     </div>
                   </div>
 
@@ -1738,10 +1738,12 @@ onBeforeUnmount(() => {
         <v-btn
           :disabled="currentSlide === 0"
           variant="text"
-          prepend-icon="mdi-arrow-left"
+          aria-label="Previous slide"
+          class="deck-nav-btn"
           @click="prevSlide"
         >
-          Prev
+          <v-icon icon="mdi-arrow-left" />
+          <span class="d-none d-sm-inline ml-2">Prev</span>
         </v-btn>
 
         <div class="d-flex align-center ga-2">
@@ -1764,14 +1766,16 @@ onBeforeUnmount(() => {
           :disabled="isLastSlide"
           color="primary"
           variant="flat"
-          append-icon="mdi-arrow-right"
+          aria-label="Next slide"
+          class="deck-nav-btn"
           @click="nextSlide"
         >
-          Next
+          <span class="d-none d-sm-inline mr-2">Next</span>
+          <v-icon icon="mdi-arrow-right" />
         </v-btn>
         <div
           v-else
-          style="width:89px"
+          class="deck-nav-spacer"
         />
       </footer>
     </div>
@@ -1806,6 +1810,22 @@ onBeforeUnmount(() => {
 
 .deck-footer {
   border-top: 1px solid rgba(2, 4, 32, 0.08);
+}
+
+.deck-nav-spacer {
+  width: 89px;
+}
+
+@media (max-width: 599.98px) {
+  .deck-nav-btn {
+    min-width: 36px;
+    width: 36px;
+    padding: 0;
+  }
+
+  .deck-nav-spacer {
+    width: 36px;
+  }
 }
 
 .deck-title {
