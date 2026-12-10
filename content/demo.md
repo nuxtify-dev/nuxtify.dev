@@ -29,7 +29,7 @@ links:
     color: primary
 ---
 #title
-One Markdown File. [A Whole Landing Page.]{.text-secondary}
+One Markdown File = [A Whole Landing Page.]{.text-secondary}
 
 #description
 Every section on this page—hero, callout banner, feature grid, FAQ, mobile layout, and SEO metadata—comes from a single human-readable file: `content/demo.md`. Zero custom HTML, CSS, or layout code required.

@@ -33,8 +33,8 @@ interface ThemePreset {
 
 const slides: SlideMeta[] = [
   { id: 1, label: 'Hook' },
-  { id: 2, label: 'The Trap' },
-  { id: 3, label: 'Meet Nuxtify' },
+  { id: 2, label: 'Meet Nuxtify' },
+  { id: 3, label: 'The Trap' },
   { id: 4, label: 'Brand Control' },
   { id: 5, label: 'Plain Markdown' },
   { id: 6, label: 'Real Proof' },
@@ -203,7 +203,7 @@ links:
     variant: text
 ---
 #title
-One Markdown File. [A Wholee Landing Page.]{.text-secondary}
+One Markdown File = [A Wholee Landing Page.]{.text-secondary}
 
 #description
 Every section on this page—hero, callout banner, feature grid, FAQ, mobile layout, and SEO metadata—comes from a single human-readable file: \`content/demo.md\`. Zero custom HTML, CSS, or layout code required.
@@ -628,8 +628,91 @@ onBeforeUnmount(() => {
             </div>
           </section>
 
-          <!-- SLIDE 2: THE TRAP -->
+          <!-- SLIDE 2: MEET NUXTIFY -->
           <section v-else-if="currentSlide === 1">
+            <div class="text-center mb-8">
+              <h2 class="text-h4 text-md-h2 font-weight-bold mb-3">
+                Meet Nuxtify. The Website Framework for <span class="text-secondary">Humans and AI Agents</span>
+              </h2>
+              <p class="text-h6 text-medium-emphasis mx-auto deck-subtitle">
+                Built on Nuxt &amp; Vuetify. Open source and MIT Licensed.
+              </p>
+            </div>
+
+            <v-row>
+              <v-col
+                cols="12"
+                md="4"
+              >
+                <v-card
+                  variant="outlined"
+                  class="h-100 pa-6 bg-white"
+                >
+                  <v-icon
+                    icon="mdi-lightning-bolt-outline"
+                    color="secondary"
+                    size="40"
+                    class="mb-4"
+                  />
+                  <h3 class="text-h5 font-weight-bold mb-2">
+                    Less Code, Less Tokens
+                  </h3>
+                  <p class="text-body-1 text-medium-emphasis mb-0">
+                    Agents build with a block library instead of creating components from scratch.
+                  </p>
+                </v-card>
+              </v-col>
+
+              <v-col
+                cols="12"
+                md="4"
+              >
+                <v-card
+                  variant="outlined"
+                  class="h-100 pa-6 bg-white"
+                >
+                  <v-icon
+                    icon="mdi-shield-check-outline"
+                    color="secondary"
+                    size="40"
+                    class="mb-4"
+                  />
+                  <h3 class="text-h5 font-weight-bold mb-2">
+                    Engineered for Production
+                  </h3>
+                  <p class="text-body-1 text-medium-emphasis mb-0">
+                    Fast, secure, mobile optimized, accessible, and SEO-ready.
+                  </p>
+                </v-card>
+              </v-col>
+
+              <v-col
+                cols="12"
+                md="4"
+              >
+                <v-card
+                  variant="outlined"
+                  class="h-100 pa-6 bg-white"
+                >
+                  <v-icon
+                    icon="mdi-file-document-edit-outline"
+                    color="secondary"
+                    size="40"
+                    class="mb-4"
+                  />
+                  <h3 class="text-h5 font-weight-bold mb-2">
+                    Human-Readable Files
+                  </h3>
+                  <p class="text-body-1 text-medium-emphasis mb-0">
+                    Plain Markdown and tiny config files so you understand what your agent wrote.
+                  </p>
+                </v-card>
+              </v-col>
+            </v-row>
+          </section>
+
+          <!-- SLIDE 3: THE TRAP -->
+          <section v-else-if="currentSlide === 2">
             <div class="d-flex flex-column flex-md-row align-md-end justify-space-between mb-6 ga-4">
               <div class="flex-grow-1 min-w-0">
                 <h2 class="text-h4 text-md-h3 font-weight-bold">
@@ -871,89 +954,6 @@ onBeforeUnmount(() => {
                       <span><strong>Readable files</strong> you can edit yourself anytime</span>
                     </div>
                   </div>
-                </v-card>
-              </v-col>
-            </v-row>
-          </section>
-
-          <!-- SLIDE 3: MEET NUXTIFY -->
-          <section v-else-if="currentSlide === 2">
-            <div class="text-center mb-8">
-              <h2 class="text-h4 text-md-h2 font-weight-bold mb-3">
-                Meet Nuxtify. The Website Framework for <span class="text-secondary">Humans and AI Agents</span>
-              </h2>
-              <p class="text-h6 text-medium-emphasis mx-auto deck-subtitle">
-                Built on Nuxt &amp; Vuetify. Open source and MIT Licensed.
-              </p>
-            </div>
-
-            <v-row>
-              <v-col
-                cols="12"
-                md="4"
-              >
-                <v-card
-                  variant="outlined"
-                  class="h-100 pa-6 bg-white"
-                >
-                  <v-icon
-                    icon="mdi-lightning-bolt-outline"
-                    color="secondary"
-                    size="40"
-                    class="mb-4"
-                  />
-                  <h3 class="text-h5 font-weight-bold mb-2">
-                    Less Code, Less Tokens
-                  </h3>
-                  <p class="text-body-1 text-medium-emphasis mb-0">
-                    Agents build with a block library instead of creating components from scratch.
-                  </p>
-                </v-card>
-              </v-col>
-
-              <v-col
-                cols="12"
-                md="4"
-              >
-                <v-card
-                  variant="outlined"
-                  class="h-100 pa-6 bg-white"
-                >
-                  <v-icon
-                    icon="mdi-shield-check-outline"
-                    color="secondary"
-                    size="40"
-                    class="mb-4"
-                  />
-                  <h3 class="text-h5 font-weight-bold mb-2">
-                    Engineered for Production
-                  </h3>
-                  <p class="text-body-1 text-medium-emphasis mb-0">
-                    Fast, secure, mobile optimized, accessible, and SEO-ready.
-                  </p>
-                </v-card>
-              </v-col>
-
-              <v-col
-                cols="12"
-                md="4"
-              >
-                <v-card
-                  variant="outlined"
-                  class="h-100 pa-6 bg-white"
-                >
-                  <v-icon
-                    icon="mdi-file-document-edit-outline"
-                    color="secondary"
-                    size="40"
-                    class="mb-4"
-                  />
-                  <h3 class="text-h5 font-weight-bold mb-2">
-                    Human-Readable Files
-                  </h3>
-                  <p class="text-body-1 text-medium-emphasis mb-0">
-                    Plain Markdown and tiny config files so you understand what your agent wrote.
-                  </p>
                 </v-card>
               </v-col>
             </v-row>
@@ -1628,7 +1628,7 @@ onBeforeUnmount(() => {
               class="pa-3 pa-md-4 text-center"
             >
               <div class="text-body-1 font-weight-bold">
-                A shared foundation keeps every repo lean. Put your AI budget towards features, not boilerplate.
+                Put your AI budget towards features, not boilerplate.
               </div>
             </v-card>
           </section>
