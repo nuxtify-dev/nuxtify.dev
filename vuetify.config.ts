@@ -14,5 +14,6 @@ export default defineVuetifyConfiguration({
   },
   defaults: {
     VBtn: { rounded: 0 },
+    VChip: { tag: 'div' },
   },
 })

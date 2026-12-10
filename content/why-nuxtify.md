@@ -40,22 +40,22 @@ description: You can—and AI agents work better on Nuxtify. Pairing your coding
   ::PageSplitList
   ---
   items:
-    - title: 1. AI agents work better with local files and real constraints
+    - title: AI agents work better with local files and real constraints
       description: |
         Every page, config file, and component override lives locally in Git—Markdown, TypeScript, and Vue. There is no opaque hosted dashboard hiding your content or structure.
 
         Your coding agent (Claude Code, Antigravity, Codex, or whatever you prefer) reads your repository directly and authors against typed CMS collections and pre-built page blocks instead of creating dozens of fragile boilerplate files. Start with the [Build with AI guide](/docs/getting-started/build-with-ai) or point your agent straight at [`/llms.txt`](/llms.txt).
-    - title: 2. Generating code is cheap, maintaining it isn't
+    - title: Generating code is cheap, maintaining it isn't
       description: |
         Prompting a custom marketing site, blog, and docs engine from scratch leaves you owning every line of layout, routing, table-of-contents, and SEO plumbing across every future release.
 
         Nuxtify keeps that infrastructure inside versioned, upgradeable Nuxt modules updated with `npm update`—so your repository stays small, readable, and focused on what makes your product unique.
-    - title: 3. An established design system, not vibe-coded sameness
+    - title: An established design system, not vibe-coded sameness
       description: |
         Generated sites quickly start to look like every other template, and visual consistency drifts every time a new page gets added.
 
         Nuxtify builds on [Vuetify](https://vuetifyjs.com/), giving you accessible, battle-tested UI primitives and centralized theming in `vuetify.config.ts`. Change colors, typography, or component defaults once and every page—human-written or agent-authored—stays cohesive.
-    - title: 4. Invisible production details stay right
+    - title: Invisible production details stay right
       description: |
         The details that quietly break in hand-rolled sites are solved once and maintained across releases: keeping draft and scheduled posts out of `sitemap.xml` and production queries, emitting structured Schema.org data, responsive mobile navigation, and image optimization.
   ---

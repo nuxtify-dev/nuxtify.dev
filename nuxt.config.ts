@@ -79,6 +79,18 @@ export default defineNuxtConfig({
     },
   },
 
+  hints: {
+    features: {
+      htmlValidate: {
+        options: {
+          rules: {
+            'element-permitted-content': 'off',
+          },
+        },
+      },
+    },
+  },
+
   nuxtifyCms: {
     content: {
       articles: {
