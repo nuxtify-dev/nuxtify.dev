@@ -1,0 +1,7 @@
+# Auto-detect text files and normalize them to LF in the repository
+* text=auto eol=lf
+
+# Force Windows-specific files to keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
