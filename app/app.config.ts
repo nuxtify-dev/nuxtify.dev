@@ -114,8 +114,8 @@ export default defineAppConfig({
         //   to: "/features",
         // },
         {
-          text: 'Showcase',
-          to: '/showcase',
+          text: 'Demo',
+          to: '/demo',
         },
         {
           text: 'Docs',
@@ -125,7 +125,7 @@ export default defineAppConfig({
 
       secondary: [
         {
-          text: 'View on GitHub',
+          text: 'Star on GitHub',
           href: 'https://github.com/nuxtify-dev/cms',
           icon: 'mdi-github',
           openInNew: true,
@@ -148,6 +148,10 @@ export default defineAppConfig({
             {
               text: 'About',
               to: '/about',
+            },
+            {
+              text: 'Demo',
+              to: '/demo',
             },
             {
               text: 'Showcase',
