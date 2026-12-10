@@ -344,11 +344,13 @@ const parsedDemoHero = computed(() => {
   }
 })
 
-const agentStarterPrompt = `Build a website using @nuxtify/cms (Nuxt 4 + Vuetify 3 + Nuxt Content v3).
+const agentStarterPrompt = `Build a website using the official Nuxtify Starter template (@nuxtify/cms + Nuxt 4 + Vuetify 3 + Nuxt Content v3).
 
-Before writing code, read the official Nuxtify documentation starting from:
-- https://nuxtify.dev/llms.txt
-- https://nuxtify.dev/docs/getting-started/build-with-ai.md
+Start from https://github.com/nuxtify-dev/starter:
+- If in an empty directory, run \`npx giget@latest gh:nuxtify-dev/starter .\` (or into \`my-site\`) and \`npm install\`.
+- Follow the pre-installed AGENTS.md and read:
+  - https://nuxtify.dev/llms.txt
+  - https://nuxtify.dev/docs/getting-started/build-with-ai.md
 
 Project brief:
 - Brand name: [Your Project Name]
@@ -356,7 +358,7 @@ Project brief:
 - Brand colors: primary [#020420], secondary [#00DC82]
 - Pages to create: [Home (/), About (/about), Contact (/contact)]
 
-Keep the repo lean: rely on @nuxtify/cms layouts, pre-built page blocks, and vuetify.config.ts defaults instead of creating custom headers, footers, or CSS files.`
+Keep the repo lean: rely on @nuxtify/cms layouts, pre-built page blocks, and vuetify.config.ts defaults instead of creating custom headers, footers, or CSS files. (Comes ready for Cloudflare Workers, or adjust nuxt.config.ts to deploy anywhere.)`
 
 const spaghettiFiles = [
   'components/Navbar.vue',
@@ -775,7 +777,7 @@ onBeforeUnmount(() => {
                       color="error"
                       variant="flat"
                     >
-                      47 boilerplate files
+                      47 files
                     </v-chip>
                   </div>
 
@@ -881,7 +883,7 @@ onBeforeUnmount(() => {
                 Meet Nuxtify. The Website Framework for <span class="text-secondary">Humans and AI Agents</span>
               </h2>
               <p class="text-h6 text-medium-emphasis mx-auto deck-subtitle">
-                Built on Nuxt &amp; Vuetify. Open source MIT License.
+                Built on Nuxt &amp; Vuetify. Open source and MIT Licensed.
               </p>
             </div>
 
@@ -1635,7 +1637,7 @@ onBeforeUnmount(() => {
           <section v-else-if="currentSlide === 7">
             <div class="text-center mb-6">
               <h2 class="text-h4 text-md-h2 font-weight-bold">
-                Try it today. <span class="text-secondary">One prompt.</span>
+                Try Nuxtify <span class="text-secondary">today</span>
               </h2>
             </div>
 
@@ -1662,6 +1664,17 @@ onBeforeUnmount(() => {
                     Scan to keep these slides, the live demo, and the starter prompt.
                   </p>
                   <div class="d-flex flex-wrap justify-center ga-2">
+                    <v-btn
+                      href="https://github.com/nuxtify-dev/starter"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      variant="outlined"
+                      color="primary"
+                      size="small"
+                      prepend-icon="mdi-rocket-launch-outline"
+                    >
+                      Nuxtify Starter
+                    </v-btn>
                     <v-btn
                       to="/docs/getting-started/build-with-ai"
                       variant="outlined"

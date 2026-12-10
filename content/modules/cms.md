@@ -19,7 +19,17 @@ seo:
   description: Author marketing pages, blogs, and documentation in local Markdown with typed CMS collections, pre-built page blocks, and technical SEO out of the box.
 ---
 
-## Quick Install
+## Quick Start
+
+The preferred way to start a new `@nuxtify/cms` project is the official [**Nuxtify Starter**](https://github.com/nuxtify-dev/starter) template—pre-wired with content schemas, Vuetify config, `AGENTS.md`, and ready-to-go Cloudflare Workers deployment (while deployable anywhere Nuxt runs):
+
+```bash
+npx giget@latest gh:nuxtify-dev/starter my-site
+cd my-site
+npm install
+```
+
+Adding `@nuxtify/cms` to an existing Nuxt 4 project instead? Install the module directly:
 
 ```bash
 npx nuxt module add @nuxtify/cms

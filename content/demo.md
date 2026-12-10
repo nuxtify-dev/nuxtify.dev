@@ -100,7 +100,7 @@ title: Quick Questions
 ::PageCta
 ---
 title: Ready to Try Nuxtify?
-description: Copy the one-prompt quickstart from the docs or walk through the interactive slide deck.
+description: Start with the official Nuxtify Starter template, copy the one-prompt quickstart from the docs, or walk through the interactive slide deck.
 variant: tonal
 links:
   - text: Build with AI Guide

@@ -20,6 +20,8 @@ This site demonstrates how to build and customize a production site with Nuxtify
 
 Explore the live site: [Why Nuxtify?](https://nuxtify.dev/why-nuxtify) · [Documentation](https://nuxtify.dev/docs) · [Modules](https://nuxtify.dev/modules) · [Showcase](https://nuxtify.dev/showcase)
 
+> **Starting a new `@nuxtify/cms` site?** Use the official [**Nuxtify Starter**](https://github.com/nuxtify-dev/starter) template (`npx giget@latest gh:nuxtify-dev/starter my-site`)—pre-configured for Cloudflare Workers (and deployable anywhere Nuxt runs).
+
 ## 🚀 Quick Start
 
 ```bash
