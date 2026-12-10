@@ -16,8 +16,6 @@
   "editor.codeActionsOnSave": {
     "source.organizeImports": "never"
   },
-  "geminicodeassist.chat.automaticScrolling": false,
-  "geminicodeassist.enableTelemetry": false,
   "editor.unicodeHighlight.allowedCharacters": {
     "–": true
   },
