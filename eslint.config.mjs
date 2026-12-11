@@ -8,6 +8,12 @@ export default withNuxt({
     'import/order': 'warn',
     '@stylistic/no-multiple-empty-lines': ['error', { max: 1 }],
     'vue/comma-dangle': ['error', 'always-multiline'],
+    'vue/v-bind-style': ['error', 'shorthand', { sameNameShorthand: 'always' }],
+    'vue/max-attributes-per-line': ['error', { singleline: 1, multiline: 1 }],
+    'vue/valid-v-slot': ['error', {
+      allowModifiers: true,
+    }],
+    'no-empty': ['error', { allowEmptyCatch: false }],
   },
 })
   .append(await mdcLint({
