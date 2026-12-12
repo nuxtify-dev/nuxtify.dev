@@ -203,7 +203,7 @@ export default defineAppConfig({
     credits: {
       creator: {
         name: 'David Stack',
-        domain: 'davidstack.io',
+        url: 'https://davidstack.io/?utm_source=nuxtify.dev&utm_medium=referral',
       },
       prependText: '© Nuxtify. Mindfully crafted with ❤️ by',
       appendText: 'Released under the MIT License for developers around the world.',
